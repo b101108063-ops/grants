@@ -23,7 +23,7 @@ weight: 7
 
 **5.** 頸部皮膚及部分後頭部皮膚由 cervical plexus 分支的皮神經支配。這些皮神經在 **sternocleidomastoid muscle** 後緣中點附近進入淺層筋膜（圖 7.5）。識別：
 
-- **Lesser occipital nerve**——沿 **sternocleidomastoid muscle** 後緣上行。支配耳後方的头皮部分。
+- **Lesser occipital nerve**——沿 **sternocleidomastoid muscle** 後緣上行。支配耳後方的頭皮部分。
 - **Great auricular nerve**——越過 **sternocleidomastoid muscle** 淺面，與 **external jugular vein** 平行。支配耳下部、腮腺區域皮膚，以及從下頜骨角到乳突的皮膚區域。
 - **Transverse cervical nerve**——橫越 **sternocleidomastoid muscle** 及頸部。支配頸前三角的皮膚。若找不到 **transverse cervical nerve**，可能已隨 **platysma muscle** 移除。
 - **Supraclavicular nerves**——向下走行，支配肩部皮膚。觀察內側、中間和外側分支。
@@ -217,8 +217,8 @@ weight: 7
 - **Superior thyroid artery**——起於 **external carotid artery** 前表面，約在甲狀軟骨大角上緣水平。它下行至甲狀腺葉上極。**Superior laryngeal artery** 是 **superior thyroid artery** 的分支，與 **internal branch of superior laryngeal nerve** 一起穿過 **thyrohyoid membrane**。
 - **Lingual artery**——約在舌骨大角水平起於 **external carotid artery** 前表面（圖 7.9）。它深入舌肌。不在 此時追蹤。
 - **Facial artery**——約在 **lingual artery** 上方起於 **external carotid artery** 前表面（圖 7.9）。它經 **digastric muscle** 後腹內側和 **submandibular gland** 淺層深面。**Facial artery** 越過下頜骨下緣進入面部。此時不要追蹤至面部。20% 的標本中，**lingual artery** 和 **facial artery** 起於共同幹。
-- **Occipital artery**——起於 **external carotid artery** 後表面，支配部分头皮（圖 7.9）。
-- **Posterior auricular artery**——起於 **external carotid artery** 後表面，越過耳後方，支配部分头皮。若 **sternocleidomastoid muscle** 未完全翻開，此分支可能不可見。
+- **Occipital artery**——起於 **external carotid artery** 後表面，支配部分頭皮（圖 7.9）。
+- **Posterior auricular artery**——起於 **external carotid artery** 後表面，越過耳後方，支配部分頭皮。若 **sternocleidomastoid muscle** 未完全翻開，此分支可能不可見。
 
 **20.** 用鈍性解剖清理 **common carotid artery** 分叉處。識別 **carotid sinus**，它是 **internal carotid artery** 起始處附近的擴張部。**Carotid sinus** 壁內含有監測血壓的壓力感受器。**Carotid sinus** 由 **glossopharyngeal nerve (IX)** 和 **vagus nerve (X)** 支配。
 
@@ -263,7 +263,7 @@ weight: 7
 
 **6.** 找到 **accessory nerve (XI)** 穿過 **sternocleidomastoid muscle** 深表面、顱底附近的部位。向上追蹤 **accessory nerve** 至盡頭。注意 **accessory nerve** 穿過 jugular foramen 離開顱骨，但此關係位置太高，此時不可見。
 
-**7.** 為更好地進入深層結構，在 **internal jugular vein** 注入處切斷 **common facial vein**（圖 7.7）。在中间腱處橫斷 **digastric muscle**，向上翻開後腹。
+**7.** 為更好地進入深層結構，在 **internal jugular vein** 注入處切斷 **common facial vein**（圖 7.7）。在中間腱處橫斷 **digastric muscle**，向上翻開後腹。
 
 **8.** 觸摸舌骨大角尖（圖 7.7）。在舌骨大角尖上方找到 **hypoglossal nerve (XII)**。觀察一條 **occipital artery** 的肌支越過 **hypoglossal nerve** 上方。除其腦神經軸突外，**hypoglossal nerve** 也攜帶 C1 脊神經軸突。這些 C1 軸突部分離開形成 **nerve to thyrohyoid muscle**。
 *[G 769; L 313; N 31; R 182; C 532]*
@@ -293,8 +293,8 @@ weight: 7
 - **Superior thyroid artery**——起於 **external carotid artery** 前表面，約在甲狀軟骨大角上緣水平。它下行至甲狀腺葉上極。**Superior laryngeal artery** 是 **superior thyroid artery** 的分支，與 **internal branch of superior laryngeal nerve** 一起穿過 **thyrohyoid membrane**。
 - **Lingual artery**——約在舌骨大角水平起於 **external carotid artery** 前表面（圖 7.9）。它深入舌肌。此時不要追蹤。
 - **Facial artery**——約在 **lingual artery** 上方起於 **external carotid artery** 前表面（圖 7.9）。它經 **digastric muscle** 後腹內側和 **submandibular gland** 淺層深面。**Facial artery** 越過下頜骨下緣進入面部。此時不要追蹤至面部。20% 的標本中，**lingual artery** 和 **facial artery** 起於共同幹。
-- **Occipital artery**——起於 **external carotid artery** 後表面，支配部分头皮（圖 7.9）。
-- **Posterior auricular artery**——起於 **external carotid artery** 後表面，越過耳後方，支配部分头皮。此分支可能不可見，若 **sternocleidomastoid muscle** 未完全翻開。
+- **Occipital artery**——起於 **external carotid artery** 後表面，支配部分頭皮（圖 7.9）。
+- **Posterior auricular artery**——起於 **external carotid artery** 後表面，越過耳後方，支配部分頭皮。此分支可能不可見，若 **sternocleidomastoid muscle** 未完全翻開。
 
 **20.** 用鈍性解剖清理 **common carotid artery** 分叉處。識別 **carotid sinus**，它是 **internal carotid artery** 起始處附近的擴張部。**Carotid sinus** 壁內含有監測血壓的壓力感受器。**Carotid sinus** 由 **glossopharyngeal nerve (IX)** 和 **vagus nerve (X)** 支配。
 
@@ -320,7 +320,7 @@ weight: 7
 
 **7.** 回顧 **ansa cervicalis** 及其與 **hypoglossal nerve** 和 **carotid sheath** 的關係。
 
-**8.** 注意 **superior laryngeal nerve** 走行於內頸和外頸动脉內側，而 **hypoglossal nerve** 走行於內頸和外頸动脉外側。
+**8.** 注意 **superior laryngeal nerve** 走行於內頸和外頸動脈內側，而 **hypoglossal nerve** 走行於內頸和外頸動脈外側。
 
 ---
 
@@ -346,7 +346,7 @@ weight: 7
 
 **6.** 甲狀腺上、中靜脈是 **internal jugular vein** 的屬支（圖 7.10）。左右甲狀腺下靜脈下行至胸部，在氣管前面走行。左右甲狀腺下靜脈分別注入左右 brachiocephalic vein。
 
-**7.** 尋找甲狀腺最下动脉（L. ima，最低位）。甲狀腺最下动脉是一種相對罕見（發表報告顯示發生率為 2% 至 12% 人口）但臨床意義重大的變異。存在時，甲狀腺最下动脉從下方靠近正中線進入甲狀腺。
+**7.** 尋找甲狀腺最下動脈（L. ima，最低位）。甲狀腺最下動脈是一種相對罕見（發表報告顯示發生率為 2% 至 12% 人口）但臨床意義重大的變異。存在時，甲狀腺最下動脈從下方靠近正中線進入甲狀腺。
 
 **8.** 用剪刀切斷甲狀腺峽部。用鈍性解剖將峽部從氣管軟骨環離斷。將兩葉廣泛分開。
 
@@ -364,7 +364,7 @@ weight: 7
 
 **1.** 回顧甲狀腺與 infrahyoid muscles、**carotid sheaths**、喉和氣管的關係。
 
-**2.** 使用插圖和已解剖標本回顧甲狀腺的血液供應和靜脈引流。注意每側只有兩條甲狀腺动脉（上和下），但有三條甲狀腺靜脈（上、中和下）。
+**2.** 使用插圖和已解剖標本回顧甲狀腺的血液供應和靜脈引流。注意每側只有兩條甲狀腺動脈（上和下），但有三條甲狀腺靜脈（上、中和下）。
 
 **3.** 回顧甲狀旁腺與甲狀腺的關係。使用胚胎學教科書回顧甲狀腺和甲狀旁腺在發育過程中的起源和遷移。
 
@@ -386,9 +386,9 @@ weight: 7
 
 **2.** 向上翻開 **sternocleidomastoid muscle**、**sternohyoid muscle** 和 **sternothyroid muscle**。
 
-**3.** 用鈍性解剖清理 **omohyoid muscle** 下腹（圖 7.8）。注意下腹和上腹由中间腱連接。筋膜吊帶將中间腱束縛於鎖骨。回顧 **omohyoid muscle** 的附著處和作用。
+**3.** 用鈍性解剖清理 **omohyoid muscle** 下腹（圖 7.8）。注意下腹和上腹由中間腱連接。筋膜吊帶將中間腱束縛於鎖骨。回顧 **omohyoid muscle** 的附著處和作用。
 
-**4.** 用剪刀切斷將 **omohyoid muscle** 中间腱束縛於鎖骨的筋膜吊帶。
+**4.** 用剪刀切斷將 **omohyoid muscle** 中間腱束縛於鎖骨的筋膜吊帶。
 
 **5.** 從頸上部向下追蹤 **external jugular vein**，直至它在鎖骨附近穿過深層頸部筋膜。注意 **external jugular vein** 是 **subclavian vein** 的唯一屬支（圖 7.11）。
 
@@ -417,7 +417,7 @@ weight: 7
   - **Suprascapular artery**——向外側和後方走行至 **suprascapular notch** 區域（圖 7.11）。在肩部它越過 **transverse scapular ligament** 上方，支配 **supraspinatus muscle** 和 **infraspinatus muscle**。
   - **Inferior thyroid artery**——向內側走向甲狀腺。追蹤 **inferior thyroid artery** 至甲狀腺。通常 **inferior thyroid artery** 走行於頸部交感幹後方。**Ascending cervical artery** 是 **inferior thyroid artery** 的分支。
 
-**12.** **Subclavian artery** 第二部分有一條分支：**costocervical trunk**（圖 7.12）。**Costocervical trunk** 起於 **subclavian artery** 第二部分後表面。用手指將 **subclavian artery** 從第一肋表面抬起，用鈍性解剖尋找向後上方在胸膜頂上方走行的 **costocervical trunk**。**Costocervical trunk** 分為 **deep cervical artery** 和 **supreme intercostal artery**。**Supreme intercostal artery** 發出第一和第二肋間後动脉。
+**12.** **Subclavian artery** 第二部分有一條分支：**costocervical trunk**（圖 7.12）。**Costocervical trunk** 起於 **subclavian artery** 第二部分後表面。用手指將 **subclavian artery** 從第一肋表面抬起，用鈍性解剖尋找向後上方在胸膜頂上方走行的 **costocervical trunk**。**Costocervical trunk** 分為 **deep cervical artery** 和 **supreme intercostal artery**。**Supreme intercostal artery** 發出第一和第二肋間後動脈。
 
 **13.** **Subclavian artery** 第三部分有一條分支：**dorsal scapular artery**。**Dorsal scapular artery** 穿過臂叢上、中幹之間，支配肩胛區的肌肉（圖 7.11）。約 30% 的標本中，**dorsal scapular artery** 起於 **transverse cervical artery** 而非 **subclavian artery**。
 
@@ -470,7 +470,7 @@ weight: 7
 
 ## The Skull as a Tool
 
-頭部的解剖首先是对顱神經行徑和分布以及頸外动脉分支的解剖。所有顱神經和許多血管都通過顱骨的孔裂。因此，顱骨是組織頭頸部軟組織研究的重要工具。將根據需要研究顱骨的各部分，並隨解剖進展添加細節。
+頭部的解剖首先是對顱神經行徑和分布以及頸外動脈分支的解剖。所有顱神經和許多血管都通過顱骨的孔裂。因此，顱骨是組織頭頸部軟組織研究的重要工具。將根據需要研究顱骨的各部分，並隨解剖進展添加細節。
 
 **THE HEAD AND NECK** 219
 
@@ -1089,7 +1089,7 @@ Calvaria 的骨頭為大腦半球提供保護覆蓋。要觀察顱腔的內部�
 
 **7.** 鋸切時，輪流將身體從仰臥轉為俯臥再回到仰臥。完成完整周向切割後，反覆將鑿子插入鋸切口並輕輕用錘子敲擊以折斷 **calvaria** 的內板。繼續此程序直到 **calvaria** 可以被撬開。
 
-**8.** 通過用鑷子手柄或鑿子刀片將 **calvaria** 從 **dura mater** 撬開來移除。从前向後工作，不要使用過多的力。暴力拉扯可能導致 **dura** 撕裂和腦損傷。
+**8.** 通過用鑷子手柄或鑿子刀片將 **calvaria** 從 **dura mater** 撬開來移除。從前向後工作，不要使用過多的力。暴力拉扯可能導致 **dura** 撕裂和腦損傷。
 
 Coronal suture
 Parietal bone
@@ -1182,8 +1182,8 @@ Cut dura along dashed line
 Cuts to open the dura mater.
 
 > **臨床重點**
-> 头皮中的結締組織層含有附著於血管外表面的膠原纖維。當頭皮的血管被切斷時，結締組織使管腔保持開放，導致大量出血。
-> 若感染發生在头皮，它可以在疏鬆結締組織層內傳播。因此，疏鬆結締組織層常被稱為「危險區」。從「危險區」，感染可能通過導靜脈進入顱腔。
+> 頭皮中的結締組織層含有附著於血管外表面的膠原纖維。當頭皮的血管被切斷時，結締組織使管腔保持開放，導致大量出血。
+> 若感染發生在頭皮，它可以在疏鬆結締組織層內傳播。因此，疏鬆結締組織層常被稱為「危險區」。從「危險區」，感染可能通過導靜脈進入顱腔。
 
 **Dissection Follow-up（解剖後續）**
 
@@ -1253,7 +1253,7 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 ## 顱腔底部（Dural Venous Sinuses 續）
 
-**6.** 觀察顱腔底部。注意**硬膜（dura mater）**覆蓋所有骨頭，並提供腦神經通過的開口。硬膜層之間存在小型硬膜靜脈竇。由於這些小型硬膜靜脈竇難以直接演示，請使用 Atlas 圖譜來研究以下結構：
+**6.** 觀察顱腔底部。注意**硬膜**（dura mater）覆蓋所有骨頭，並提供腦神經通過的開口。硬膜層之間存在小型硬膜靜脈竇。由於這些小型硬膜靜脈竇難以直接演示，請使用 Atlas 圖譜來研究以下結構：
 *[G 645 | LWW Atlas 342 | Netter's 103 | Color Atlas 87 | Clemente's 588]*
 
 - **Sphenoparietal sinus**（蝶骨頂竇）
@@ -1262,13 +1262,13 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 - **Inferior petrosal sinus**（岩下竇）
 - **Basilar plexus**（基底叢）
 
-> **臨床重點**：海綿竇（Cavernous Sinus）—— 當顱底骨折時，**頸內動脈（internal carotid artery）**可能在海綿竇內破裂。血液進入海綿竇後，會經由眼靜脈逆流，導致眼眶充血、眼球突出，且眼球搏動與橈動脈脈搏同步（稱為搏動性眼球突出，pulsating exophthalmos）。
+> **臨床重點**：海綿竇（Cavernous Sinus）—— 當顱底骨折時，**頸內動脈**（internal carotid artery）可能在海綿竇內破裂。血液進入海綿竇後，會經由眼靜脈逆流，導致眼眶充血、眼球突出，且眼球搏動與橈動脈脈搏同步（稱為搏動性眼球突出，pulsating exophthalmos）。
 
 ### Dissection Follow-up
 
 **1.** 複習硬膜皺褶的結構，並建立其空間排列的三維概念。
 
-**2.** 說明一滴血液從以下結構到**頸內靜脈（internal jugular vein）**的路徑：
+**2.** 說明一滴血液從以下結構到**頸內靜脈**（internal jugular vein）的路徑：
    - 從上大腦靜脈至上大腦靜脈
    - 從蝶骨頂竇到乙狀竇
    - 從大腦大靜脈到頸內靜脈
@@ -1293,7 +1293,7 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 - **Lateral sulcus**（外側裂）
 - **Temporal lobe**（顳葉）
 
-**2.** 辨識**小腦（cerebellum）**和**腦幹（brainstem）**。
+**2.** 辨識**小腦**（cerebellum）和**腦幹（brainstem）**。
 
 **3.** 參照顱骨，辨識三個顱窩：前顱窩、中顱窩和後顱窩（圖 7.42）。使用大體標本和大腦來驗證以下關係：
 *[Netter's 11 | Clemente's 586]*
@@ -1302,19 +1302,19 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 - 顳葉位於**中顱窩（middle cranial fossa）**。
 - 小腦位於**後顱窩（posterior cranial fossa）**。
 - 枕葉位於小腦幕（cerebellar tentorium）的上方。
-- 腦幹在**枕骨大孔（foramen magnum）**處與頸部脊髓延續。
+- 腦幹在**枕骨大孔**（foramen magnum）處與頸部脊髓延續。
 
-**4.** 檢查大腦底面，注意其被**蛛網膜（arachnoid mater）**覆蓋。使用探針掀起蛛網膜，暴露其中的动脉。觀察以下結構（圖 7.43）：
+**4.** 檢查大腦底面，注意其被**蛛網膜**（arachnoid mater）覆蓋。使用探針掀起蛛網膜，暴露其中的動脈。觀察以下結構（圖 7.43）：
 *[G 652 | LWW Atlas 347 | Netter's 137 | Color Atlas 93 | Clemente's 581]*
 
-> **臨床重點**：大腦**椎動脈（vertebral artery）**和**頸內動脈（internal carotid artery）**供應大腦血液。每條椎动脉发出一條**後下小腦动脉（PICA）**。兩條椎动脉會合形成**基底动脉（basilar artery）**。基底动脉發出**前下小腦动脉（AICA）**、**上小腦动脉（superior cerebellar artery）**和數條腦橋支。基底动脉末端分為兩條**大腦後动脉（posterior cerebral artery）**。每條大腦後动脉发出一條**後交通动脉**與頸內动脉吻合。頸內动脉發出**眼动脉（ophthalmic artery）**後，末端分為**大腦中动脉（middle cerebral artery）**和**大腦前动脉（anterior cerebral artery）**。兩條大腦前动脉由**前交通动脉（anterior communicating artery）**連接。
+> **臨床重點**：大腦**椎動脈**（vertebral artery）和**頸內動脈**（internal carotid artery）供應大腦血液。每條椎動脈發出一條**後下小腦動脈（PICA）**。兩條椎動脈會合形成**基底動脈（basilar artery）**。基底動脈發出**前下小腦動脈（AICA）**、**上小腦動脈**（superior cerebellar artery）和數條腦橋支。基底動脈末端分為兩條**大腦後動脈（posterior cerebral artery）**。每條大腦後動脈發出一條**後交通動脈**與頸內動脈吻合。頸內動脈發出**眼動脈**（ophthalmic artery）後，末端分為**大腦中動脈**（middle cerebral artery）和**大腦前動脈（anterior cerebral artery）**。兩條大腦前動脈由**前交通動脈**（anterior communicating artery）連接。
 
-- **大腦动脉環（cerebral arterial circle）**由以下血管構成：
-  - **Posterior cerebral artery**（大腦後动脉）
-  - **Posterior communicating artery**（後交通动脉）
-  - **Internal carotid artery**（頸內动脉）
-  - **Anterior cerebral artery**（大腦前动脉）
-  - **Anterior communicating artery**（前交通动脉）
+- **大腦動脈環**（cerebral arterial circle）由以下血管構成：
+  - **Posterior cerebral artery**（大腦後動脈）
+  - **Posterior communicating artery**（後交通動脈）
+  - **Internal carotid artery**（頸內動脈）
+  - **Anterior cerebral artery**（大腦前動脈）
+  - **Anterior communicating artery**（前交通動脈）
 
 **5.** 在大腦底面，辨識以下腦神經（圖 7.43）：
 
@@ -1341,9 +1341,9 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 **2.** 複習硬膜皺褶及其與大腦半球和小腦的關係。
 
-**3.** 複習大腦动脉環的形成。
+**3.** 複習大腦動脈環的形成。
 
-**4.** 記住頸內动脉和椎动脉的起源及進入顱腔的路徑。
+**4.** 記住頸內動脈和椎動脈的起源及進入顱腔的路徑。
 
 ---
 
@@ -1375,7 +1375,7 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 - **Hypophyseal fossa**（垂體窩）
 - **Dorsum sellae**（鞍背）
 - **Posterior clinoid process**（後床突）
-- Greater wing（大脑翼）
+- Greater wing（大腦翼）
 - **Foramen rotundum**（圓孔）
 - **Foramen ovale**（卵圓孔）
 - **Foramen spinosum**（棘孔）
@@ -1394,7 +1394,7 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 - Groove for the transverse sinus（橫竇溝）
 - Internal occipital protuberance（枕內隆凸）
 
-> **臨床重點**：**海綿竇（Cavernous Sinus）**位於蝶骨體兩側，內含**頸內动脉（internal carotid artery）**和複数腦神經（III、IV、V1、V2、VI）。海綿竇症候群（Cavernous Sinus Syndrome）可因腫瘤、血栓或感染影響這些結構，導致眼瞼下垂、眼球運動障礙和面部感覺異常。
+> **臨床重點**：**海綿竇**（Cavernous Sinus）位於蝶骨體兩側，內含**頸內動脈**（internal carotid artery）和複數腦神經（III、IV、V1、V2、VI）。海綿竇症候群（Cavernous Sinus Syndrome）可因腫瘤、血栓或感染影響這些結構，導致眼瞼下垂、眼球運動障礙和面部感覺異常。
 
 ### Dissection Instructions
 
@@ -1403,11 +1403,11 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 **1.** 只在右側，用探針沿額骨切緣鬆開硬膜。用手指抓住硬膜，向後拉至蝶骨小翼。用剪刀沿蝶骨嵴和中線切開硬膜並移除。
 
-**2.** 注意**蝶骨頂竇（sphenoparietal sinus）**位於蝶骨嵴處。
+**2.** 注意**蝶骨頂竇**（sphenoparietal sinus）位於蝶骨嵴處。
 
 **3.** 辨識構成前顱窩的三塊骨頭：蝶骨、篩骨和額骨眶部（圖 7.44）。注意額骨眶部形成眼眶頂壁。
 
-**4.** 大腦移除前，**大腦鐮（cerebral falx）**附著於雞冠，額葉位於眶部骨面上。**嗅球（olfactory bulb）**位於篩板上，嗅神經（I）的纖維穿過篩板孔進入鼻腔（圖 7.45）。
+**4.** 大腦移除前，**大腦鐮**（cerebral falx）附著於雞冠，額葉位於眶部骨面上。**嗅球**（olfactory bulb）位於篩板上，嗅神經（I）的纖維穿過篩板孔進入鼻腔（圖 7.45）。
 
 #### 中顱窩（Middle Cranial Fossa）
 *[G 646, 650 | L 346, 355 | N 103 | R 73 | C 588]*
@@ -1416,11 +1416,11 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 **2.** 觀察覆蓋中顱窩的硬膜。硬膜隱藏了顱骨上所有孔口及通過的神經和血管（圖 7.45，左側）。
 
-**3.** 辨識透过硬膜可見的**腦膜中动脉（middle meningeal artery）**（圖 7.45）。它看起來像一條深色線，從中顱窩最深點向外側延伸。腦膜中动脉經**棘孔（foramen spinosum）**進入中顱窩。
+**3.** 辨識透過硬膜可見的**腦膜中動脈（middle meningeal artery）**（圖 7.45）。它看起來像一條深色線，從中顱窩最深點向外側延伸。腦膜中動脈經**棘孔**（foramen spinosum）進入中顱窩。
 
-**4.** 抓住蝶骨嵴處的硬膜，向後掀起至顳骨岩部上緣。注意腦膜中动脉附著於硬膜外表面。用探針輕輕分離腦膜中动脉近端，使其留在顱骨內。
+**4.** 抓住蝶骨嵴處的硬膜，向後掀起至顳骨岩部上緣。注意腦膜中動脈附著於硬膜外表面。用探針輕輕分離腦膜中動脈近端，使其留在顱骨內。
 
-**5.** 用剪刀沿顳骨岩部上緣切開硬膜並移除。小心不要切斷穿過岩部上緣前端的腦神經（動眼神經、三叉神經、滑車神經和外展神經）。注意沿切線可見**岩下竇（inferior petrosal sinus）**的腔（圖 7.45）。
+**5.** 用剪刀沿顳骨岩部上緣切開硬膜並移除。小心不要切斷穿過岩部上緣前端的腦神經（動眼神經、三叉神經、滑車神經和外展神經）。注意沿切線可見**岩下竇**（inferior petrosal sinus）的腔（圖 7.45）。
 
 **6.** 觀察中顱窩底由兩塊骨頭構成：蝶骨和顳骨（圖 7.44）。
 
@@ -1430,7 +1430,7 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
    - **動眼神經（III）**——越過顳骨岩部上緣，向前行於海綿竇外側壁內。
    - **滑車神經（IV）**——於海綿竇外側壁內，緊鄰動眼神經下方向前行進（圖 7.45）。滑車神經是一條非常細小的神經，於小腦幕切跡前端進入硬膜。
    - **眼支（V1）**——起自三叉神經節，在海綿竇外側壁內，滑車神經下方向前行進（圖 7.45）。
-   - **外展神經（VI）**——於枕骨斜坡處的硬膜上進入（圖 7.45）。外展神經在海綿竇內向前行進，與頸內动脉外側面密切相關。
+   - **外展神經（VI）**——於枕骨斜坡處的硬膜上進入（圖 7.45）。外展神經在海綿竇內向前行進，與頸內動脈外側面密切相關。
 
 **9.** 用探針清理穿過眶上裂的神經。注意其中三條神經位於海綿竇外側壁內（III、IV、V1），一條位於海綿竇內（VI）（圖 7.46）。
 
@@ -1438,13 +1438,13 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 **11.** 向前追蹤三叉神經，辨識**三叉神經節（trigeminal ganglion）**。用探針定義從三叉神經節前緣發出的三個分支（眼神支[V1]、上頜支[V2]、下頜支[V3]）。
 
-**12.** 辨識**上頜支（V2）**並向前追蹤至**圓孔（foramen rotundum）**，在此離開中顱窩（圖 7.45）。上頜支在海綿竇外側壁內，緊鄰眼神支下方走行（圖 7.46）。
+**12.** 辨識**上頜支**（V2）並向前追蹤至**圓孔（foramen rotundum）**，在此離開中顱窩（圖 7.45）。上頜支在海綿竇外側壁內，緊鄰眼神支下方走行（圖 7.46）。
 
-**13.** 辨識**下頜支（V3）**並向下追蹤至**卵圓孔（foramen ovale）**，在此離開中顱窩進入顳下窩（圖 7.45）。
+**13.** 辨識**下頜支**（V3）並向下追蹤至**卵圓孔（foramen ovale）**，在此離開中顱窩進入顳下窩（圖 7.45）。
 
-**14.** 返回海綿竇區域，用探針牽開腦神經，辨識**頸內动脉（internal carotid artery）**（圖 7.45）。頸內动脉經頸动脉管進入顱腔，在海綿竇內形成S形彎曲，在視神經附近出現。腦神經 III、IV、V1、V2 和 VI 跨越頸內动脉的外側。在這些神經中，**外展神經（VI）**與頸內动脉關係最密切（圖 7.46）。
+**14.** 返回海綿竇區域，用探針牽開腦神經，辨識**頸內動脈（internal carotid artery）**（圖 7.45）。頸內動脈經頸動脈管進入顱腔，在海綿竇內形成S形彎曲，在視神經附近出現。腦神經 III、IV、V1、V2 和 VI 跨越頸內動脈的外側。在這些神經中，**外展神經**（VI）與頸內動脈關係最密切（圖 7.46）。
 
-**15.** 辨識**垂體窩（hypophyseal fossa）**區域。垂體窩被**鞍膈（sellar diaphragm, diaphragma sellae）**覆蓋，這是硬膜的皺褶（圖 7.46）。垂體柄穿過鞍膈上的開口。垂體仍位於垂體窩內。
+**15.** 辨識**垂體窩**（hypophyseal fossa）區域。垂體窩被**鞍膈**（sellar diaphragm, diaphragma sellae）覆蓋，這是硬膜的皺褶（圖 7.46）。垂體柄穿過鞍膈上的開口。垂體仍位於垂體窩內。
 
 **16.** 在垂體柄前方和後方有兩個小型硬膜靜脈竇，稱為**前、後海綿間竇（anterior and posterior intercavernous sinuses）**（圖 7.45）。海綿間竇連接左右海綿竇。不要試圖解剖海綿間竇。
 
@@ -1454,15 +1454,15 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 #### 後顱窩（Posterior Cranial Fossa）
 *[G 646, 648 | L 346 | N 103 | R 67 | C 588]*
 
-**1.** 回憶後顱窩容納**小腦（cerebellum）**和**腦幹（brainstem）**。在枕骨大孔處，腦幹與頸髓延續。
+**1.** 回憶後顱窩容納**小腦**（cerebellum）和**腦幹（brainstem）**。在枕骨大孔處，腦幹與頸髓延續。
 
-**2.** 辨識**面神經（VII）**和**前庭蝸神經（VIII）**，在它們進入**內耳道（internal acoustic meatus）**處（圖 7.45）。此時不要跟隨它們進入骨頭。
+**2.** 辨識**面神經**（VII）和**前庭蝸神經（VIII）**，在它們進入**內耳道**（internal acoustic meatus）處（圖 7.45）。此時不要跟隨它們進入骨頭。
 
-**3.** **頸靜脈孔（jugular foramen）**在內耳道下方（圖 7.44）。辨識**舌咽神經（IX）**、**迷走神經（X）**和**副神經（XI）**的根絲在它們進入頸靜脈孔處。
+**3.** **頸靜脈孔**（jugular foramen）在內耳道下方（圖 7.44）。辨識**舌咽神經（IX）**、**迷走神經**（X）和**副神經**（XI）的根絲在它們進入頸靜脈孔處。
 
-**4.** 複習**橫竇（transverse sinus）**和**乙狀竇（sigmoid sinus）**的路徑。觀察乙狀竇在頸靜脈孔處終止，位於腦神經 IX、X、XI 出口的後方。
+**4.** 複習**橫竇**（transverse sinus）和**乙狀竇**（sigmoid sinus）的路徑。觀察乙狀竇在頸靜脈孔處終止，位於腦神經 IX、X、XI 出口的後方。
 
-**5.** 辨識**舌下神經（XII）**，在其進入**舌下神經管（hypoglossal canal）**處（圖 7.45）。
+**5.** 辨識**舌下神經（XII）**，在其進入**舌下神經管**（hypoglossal canal）處（圖 7.45）。
 
 **6.** 在左側（未解剖）顱腔，辨識腦神經，按從前向後的順序（圖 7.45）。
 
@@ -1482,7 +1482,7 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 ### Dissection Overview
 
-眼眶容納**眼球（eyeball）**和**眼球外肌（extraocular muscles）**。眼球直徑約 2.5 cm，佔據眼眶的前半部。眼眶後半部包含脂肪、眼球外肌、腦神經分支和血管。有些血管和神經穿過眼眶到達头皮和面部。
+眼眶容納**眼球**（eyeball）和**眼球外肌（extraocular muscles）**。眼球直徑約 2.5 cm，佔據眼眶的前半部。眼眶後半部包含脂肪、眼球外肌、腦神經分支和血管。有些血管和神經穿過眼眶到達頭皮和面部。
 
 解剖順序如下：先研究眼眶的骨頭。僅在右側，打開前顱窩底部，從上方解剖右側眼眶。跟隨腦神經 III、IV、V1 和 VI 穿過眶上裂進入眼眶，辨識眼球外肌。左眼眶從前方解剖。在左側，只研究眼瞼的解剖，然後移除眼球。研究眼球外肌的附著點。
 
@@ -1516,9 +1516,9 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 - **Optic canal**（視神經管）
 - **Lesser wing**（小翼）
 - **Superior orbital fissure**（眶上裂）
-- Greater wing（大脑翼）
+- Greater wing（大腦翼）
 
-> **臨床重點**：眼眶內側壁由極薄的**紙樣板（lamina papyracea）**構成，屬於篩骨。紙樣板骨折可導致眼眶內容物（包括脂肪和眼外肌）嵌入篩竇，引起眼眶氣腫或感染。
+> **臨床重點**：眼眶內側壁由極薄的**紙樣板**（lamina papyracea）構成，屬於篩骨。紙樣板骨折可導致眼眶內容物（包括脂肪和眼外肌）嵌入篩竇，引起眼眶氣腫或感染。
 
 在眼眶內側壁，辨識**前、後篩孔（anterior and posterior ethmoidal foramina）**。
 
@@ -1530,7 +1530,7 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 - 眼眶**頂壁**與**前顱窩**相鄰
 - 眼眶**底壁**與**上頜竇**相鄰
-- 眼眶**內側壁**與**篩房（ethmoidal cells）**相鄰
+- 眼眶**內側壁**與**篩房**（ethmoidal cells）相鄰
 
 眼眶骨被骨膜覆蓋，稱為**眶骨膜（periorbita）**。在視神經管和眶上裂處，眶骨膜與中顱窩的硬膜相延續。
 
@@ -1575,23 +1575,23 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 **1.** 只在左側解剖眼瞼和淚腺。
 
-**2.** 複習**眼輪匝肌（orbicularis oculi muscle）**的附著。用探針抬起眼眶部眼輪匝肌的外側部分，向內側掀起。
+**2.** 複習**眼輪匝肌**（orbicularis oculi muscle）的附著。用探針抬起眼眶部眼輪匝肌的外側部分，向內側掀起。
 
-**3.** 將薄層的瞼部眼輪匝肌從下方**瞼板（tarsal plates）**上掀起，向內側牽開。
+**3.** 將薄層的瞼部眼輪匝肌從下方**瞼板**（tarsal plates）上掀起，向內側牽開。
 
-**4.** **眶隔（orbital septum）**是一層結締組織膜，附著於眶緣骨膜和瞼板（圖 7.49、7.50）。眶隔將面部淺層筋膜與眼眶內容物分開。
+**4.** **眶隔**（orbital septum）是一層結締組織膜，附著於眶緣骨膜和瞼板（圖 7.49、7.50）。眶隔將面部淺層筋膜與眼眶內容物分開。
 
 **5.** 辨識構成眼瞼形狀的**瞼板（tarsal plates）**（圖 7.49）。瞼板腺嵌入每個瞼板後面。瞼板腺通過位於睫毛後方的小孔分泌。一種油性物質覆蓋瞼緣，防止淚液溢出。
 
 > **臨床重點**：瞼板腺囊腫（Chalazion）——如果瞼板腺的導管阻塞，會形成囊腫。囊腫位於瞼板深面、瞼板與結膜之間。相反，瞼腺炎（麥粒腫，Hordeolum）是睫毛毛囊 associated with sebaceous gland 的炎症，位於瞼板淺面。
 
-**6.** **淚腺（lacrimal gland）**位於額骨**淚窩（lacrimal fossa）**中（圖 7.49）。找到淚腺的方法：用手術刀在眶緣外上方，緊鄰眶隔處切開。用探針通過切口，分離淚腺與淚窩。注意淚腺通過 6-10 條短管排入上結膜穹窿（圖 7.51）。
+**6.** **淚腺**（lacrimal gland）位於額骨**淚窩**（lacrimal fossa）中（圖 7.49）。找到淚腺的方法：用手術刀在眶緣外上方，緊鄰眶隔處切開。用探針通過切口，分離淚腺與淚窩。注意淚腺通過 6-10 條短管排入上結膜穹窿（圖 7.51）。
 
-**7.** 使用顱骨在眶緣內側辨識**淚溝（lacrimal groove）**。觀察上頜骨**淚前嵴**構成淚溝的前界。**內側瞼韌帶（medial palpebral ligament）**附著於淚前嵴，**淚囊（lacrimal sac）**位於內側瞼韌帶後方的淚溝中（圖 7.49）。
+**7.** 使用顱骨在眶緣內側辨識**淚溝（lacrimal groove）**。觀察上頜骨**淚前嵴**構成淚溝的前界。**內側瞼韌帶**（medial palpebral ligament）附著於淚前嵴，**淚囊**（lacrimal sac）位於內側瞼韌帶後方的淚溝中（圖 7.49）。
 
-**8.** 兩條**淚小管（lacrimal canaliculi）**將淚液從眼內角排入淚囊。**鼻淚管（nasolacrimal duct）**從淚囊向下延伸，進入鼻腔下鼻道（圖 7.51）。
+**8.** 兩條**淚小管**（lacrimal canaliculi）將淚液從眼內角排入淚囊。**鼻淚管**（nasolacrimal duct）從淚囊向下延伸，進入鼻腔下鼻道（圖 7.51）。
 
-**9.** 淚液從淚腺流過眼球到眼內角。哭泣時，過多的淚液無法通過淚小管排出，泪水溢出下眼瞼。哭泣時淚液增多流入鼻腔導致抽鼻子，這是哭泣的特徵。
+**9.** 淚液從淚腺流過眼球到眼內角。哭泣時，過多的淚液無法通過淚小管排出，淚水溢出下眼瞼。哭泣時淚液增多流入鼻腔導致抽鼻子，這是哭泣的特徵。
 
 #### 右眼眶——上方入路（Right Orbit from the Superior Approach）
 *[G 658 | L 356-358 | N 86 | R 140 | C 601]*
@@ -1608,27 +1608,27 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 **6.** 用骨剪移除蝶骨小翼碎片。削去視神經管頂壁和移除前床突（圖 7.52）。
 
-**7.** 檢查眶骨膜，注意眶上神經可能透过它看到。用剪刀從眼眶頂端到眶上緣中點縱行切開眶骨膜。用鑷子將眶骨膜從深層結構上掀起，在眶上緣附近做一個橫切口。用探針張開眶骨膜的兩葉，用剪刀移除它們。
+**7.** 檢查眶骨膜，注意眶上神經可能透過它看到。用剪刀從眼眶頂端到眶上緣中點縱行切開眶骨膜。用鑷子將眶骨膜從深層結構上掀起，在眶上緣附近做一個橫切口。用探針張開眶骨膜的兩葉，用剪刀移除它們。
 
 **8.** 從此處開始，建議使用細探針和細鑷子進行解剖。
 
 **9.** 三條神經穿過眼球外肌上方進入眼眶頂端：
 
-   - **額神經（frontal nerve）**（V1 的分支）——從眼眶頂端向眶上緣走行（圖 7.52）。向前追蹤額神經，觀察它分為**滑車上神經（supratrochlear nerve）**和**眶上神經（supraorbital nerve）**。
+   - **額神經（frontal nerve）**（V1 的分支）——從眼眶頂端向眶上緣走行（圖 7.52）。向前追蹤額神經，觀察它分為**滑車上神經**（supratrochlear nerve）和**眶上神經（supraorbital nerve）**。
    - **淚神經（lacrimal nerve）**（V1 的分支）——穿過眶上裂，在額神經外側，沿眼眶外側壁走行。向前追蹤到淚腺（圖 7.52）。
-   - **滑車神經（IV）**——穿過眶上裂，在額神經內側（圖 7.52）。追蹤滑車神經到**上斜肌（superior oblique muscle）**上緣，它在此處支配該肌。
+   - **滑車神經（IV）**——穿過眶上裂，在額神經內側（圖 7.52）。追蹤滑車神經到**上斜肌**（superior oblique muscle）上緣，它在此處支配該肌。
 
-**10.** 在保留神經的情況下，用鑷子挑出脂肪小葉，暴露**提上瞼肌（levator palpebrae superioris muscle）**的上表面（圖 7.50、7.52）。提上瞼肌附著於上眼瞼。
+**10.** 在保留神經的情況下，用鑷子挑出脂肪小葉，暴露**提上瞼肌**（levator palpebrae superioris muscle）的上表面（圖 7.50、7.52）。提上瞼肌附著於上眼瞼。
 
 **11.** 盡可能在前方橫斷提上瞼肌，向後牽開。
 
 **12.** 辨識位於提上瞼肌正下方的**上直肌（superior rectus muscle）**（圖 7.50、7.52）。清理上直肌，觀察它以細扁腱附著於眼球。
 
-**13.** 在眼球附近橫斷上直肌，向後牽開（圖 7.53）。注意**動眼神經（III）**上支發出分支到上直肌下表面。
+**13.** 在眼球附近橫斷上直肌，向後牽開（圖 7.53）。注意**動眼神經**（III）上支發出分支到上直肌下表面。
 
-**14.** 在眼眶內側辨識**上斜肌（superior oblique muscle）**並向前追蹤（圖 7.53）。觀察上斜肌腱穿過**滑車（trochlea）**，以銳角彎曲，附著於眼球後外側部。
+**14.** 在眼眶內側辨識**上斜肌**（superior oblique muscle）並向前追蹤（圖 7.53）。觀察上斜肌腱穿過**滑車（trochlea）**，以銳角彎曲，附著於眼球後外側部。
 
-**15.** 在眼眶外側辨識**外直肌（lateral rectus muscle）**（圖 7.53）。外直肌以兩個頭起自**總腱環（common tendinous ring）**。總腱環圍繞視神經管和眶上裂的一部分，是四條直肌的後方附著處。**視神經（II）**、**鼻睫狀神經**、**動眼神經（III）**和**外展神經（VI）**穿過總腱環。
+**15.** 在眼眶外側辨識**外直肌（lateral rectus muscle）**（圖 7.53）。外直肌以兩個頭起自**總腱環（common tendinous ring）**。總腱環圍繞視神經管和眶上裂的一部分，是四條直肌的後方附著處。**視神經（II）**、**鼻睫狀神經**、**動眼神經**（III）和**外展神經**（VI）穿過總腱環。
 
 **16.** 用剪刀在**上直肌**和**外直肌**附著點之間切斷總腱環。現在所有穿過總腱環的結構都可見。
 
@@ -1644,16 +1644,16 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
    - **上支**——支配提上瞼肌和上直肌
    - **下支**——支配內直肌、下直肌和下斜肌
 
-**22.** **睫狀神經節（ciliary ganglion）**是副交感神經節，位於視神經和外直肌之間。直徑約 2 mm，位於眼眶頂端前方約 1 cm 處（圖 7.53）。注意短睫狀神經連接睫狀神經節與眼球後面。
+**22.** **睫狀神經節**（ciliary ganglion）是副交感神經節，位於視神經和外直肌之間。直徑約 2 mm，位於眼眶頂端前方約 1 cm 處（圖 7.53）。注意短睫狀神經連接睫狀神經節與眼球後面。
 
-**23.** 使用 Atlas 圖譜研究**眼眶上靜脈（superior ophthalmic vein）**在眼眶內的路徑。在眼內角，眼眶上靜脈與**眼角靜脈（angular vein）**吻合，而眼角靜脈是面靜脈的支流：
+**23.** 使用 Atlas 圖譜研究**眼眶上靜脈**（superior ophthalmic vein）在眼眶內的路徑。在眼內角，眼眶上靜脈與**眼角靜脈**（angular vein）吻合，而眼角靜脈是面靜脈的支流：
 *[G 664 | LWW Atlas 356 | Netter's 85 | Clemente's 562]*
 
 > **臨床重點**：眼眶靜脈（Ophthalmic Veins）——眼角靜脈與眼眶上下靜脈之間的吻合在臨床上很重要。上唇、臉頰和額頭的感染可通過面靜脈和眼角靜脈擴散到眼眶靜脈，然後進入海綿竇。海綿竇血栓形成可導致外展神經受累和外直肌功能障礙。
 
 **24.** 辨識**視神經（II）**（圖 7.53）。「視神經」實際上是腦的傳導束，被三層腦膜（硬膜、蛛網膜和軟膜）包繞。
 
-**25.** 辨識**眼动脉（ophthalmic artery）**從頸內动脉分出的地方（圖 7.54）。在眼眶內的路徑中，注意眼动脉通常跨越視神經上方，到達眼眶內側壁。用探針輕輕分離出供應眼球的**睫後动脉（posterior ciliary arteries）**。
+**25.** 辨識**眼動脈**（ophthalmic artery）從頸內動脈分出的地方（圖 7.54）。在眼眶內的路徑中，注意眼動脈通常跨越視神經上方，到達眼眶內側壁。用探針輕輕分離出供應眼球的**睫後動脈（posterior ciliary arteries）**。
 
 **26.** 內直肌、下直肌和下斜肌從上方入路不易看到，將從前方入路辨識。
 
@@ -1675,14 +1675,14 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 **6.** 進一步向前牽拉眼球，橫斷眼球表面的上和下斜肌腱，從眼眶中移除眼球。
 
-**7.** 研究眶內容物（圖 7.56）。用鑷子從眼眶後部挑出脂肪小葉。找到**下斜肌神經（nerve to inferior oblique muscle）**，向後追蹤到**動眼神經（III）**下支。
+**7.** 研究眶內容物（圖 7.56）。用鑷子從眼眶後部挑出脂肪小葉。找到**下斜肌神經（nerve to inferior oblique muscle）**，向後追蹤到**動眼神經**（III）下支。
 *[G 652 | L 354 | N 83 | R 136 | C 608]*
 
 **8.** 追蹤四條直肌到它們在總腱環上的附著點。
 
-**9.** 辨識穿過總腱環的結構：**視神經（II）**和視網膜中央动脉、**動眼神經（III）**的上和下支、**外展神經（VI）**和**鼻睫狀神經**（圖 7.56）。
+**9.** 辨識穿過總腱環的結構：**視神經**（II）和視網膜中央動脈、**動眼神經**（III）的上和下支、**外展神經**（VI）和**鼻睫狀神經**（圖 7.56）。
 
-**10.** 檢查視神經的切面，試圖識別**視網膜中央动脉（central artery of the retina）**，在切面上可見為一個黑點。
+**10.** 檢查視神經的切面，試圖識別**視網膜中央動脈（central artery of the retina）**，在切面上可見為一個黑點。
 
 **11.** 大多數從大體移除的眼球保存不佳。但如果眼球狀態良好，用新刀片沿冠狀面切開。移除玻璃體。
 
@@ -1702,7 +1702,7 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 **2.** 使用已解剖的標本複習沿海綿竇外側壁走行並穿過眶上裂到達眼眶頂端的腦神經。複習每條腦神經的眼眶路徑和功能。
 
-**3.** 複習頸內动脉穿過海綿竇的路徑，注意其與視神經在視神經管附近的關係。記住眼动脉的起源及其穿過視神經管的路徑。
+**3.** 複習頸內動脈穿過海綿竇的路徑，注意其與視神經在視神經管附近的關係。記住眼動脈的起源及其穿過視神經管的路徑。
 
 **4.** 複習視神經穿過視神經管到眼球的路徑。
 
@@ -1710,7 +1710,7 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 **6.** 使用圖譜複習眼球的運動，並將每種運動與負責的眼球外肌聯繫起來。
 
-**7.** 複習睫狀神經節，記住其節前副交感神經軸突的起源及其節後軸突到眼球的路径。說明由睫狀神經節支配的兩條平滑肌的功能。
+**7.** 複習睫狀神經節，記住其節前副交感神經軸突的起源及其節後軸突到眼球的路徑。說明由睫狀神經節支配的兩條平滑肌的功能。
 
 ---
 
@@ -1745,13 +1745,13 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 #### 咽後間隙（Retropharyngeal Space）
 
-**1.** 複習穿過枕骨大孔的結構：腦幹、左和右椎动脉、左和右副神經的頸根。複習**舌下神經（XII）**進入舌下神經管處（圖 7.45）。複習進入頸靜脈孔的結構：**舌咽神經（IX）**、**迷走神經（X）**、**副神經（XI）**和**乙狀竇（sigmoid sinus）**。
+**1.** 複習穿過枕骨大孔的結構：腦幹、左和右椎動脈、左和右副神經的頸根。複習**舌下神經**（XII）進入舌下神經管處（圖 7.45）。複習進入頸靜脈孔的結構：**舌咽神經（IX）**、**迷走神經（X）**、**副神經**（XI）和**乙狀竇（sigmoid sinus）**。
 
 **2.** 分離頸叢皮支（頸橫神經、耳大神經、枕小神經）的外周端，將它們向後移動，使其附著於脊柱。
 
-**3.** 清理兩側**胸鎖乳突肌（sternocleidomastoid muscle）**的前後緣，向上至乳突。小心保留**副神經**，將每條胸鎖乳突肌向上掀起至顳骨乳突的附著點。
+**3.** 清理兩側**胸鎖乳突肌**（sternocleidomastoid muscle）的前後緣，向上至乳突。小心保留**副神經**，將每條胸鎖乳突肌向上掀起至顳骨乳突的附著點。
 
-**4.** 顱骨朝向你，將手指插入胸鎖乳突肌後方、頸动脉鞘後方。向內推送手指直到在中線相遇，打開內臟後方的間隙。向上推送手指到顱底，向下到胸廓。你現在應該在內臟和脊柱之間有一個清晰的分離，稱為**咽後（retrovisceral）間隙**（圖 7.59，箭頭）。
+**4.** 顱骨朝向你，將手指插入胸鎖乳突肌後方、頸動脈鞘後方。向內推送手指直到在中線相遇，打開內臟後方的間隙。向上推送手指到顱底，向下到胸廓。你現在應該在內臟和脊柱之間有一個清晰的分離，稱為**咽後（retrovisceral）間隙**（圖 7.59，箭頭）。
 
 #### 頭部分離（Disarticulation of the Head）
 
@@ -1777,13 +1777,13 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 **7.** 一些頸部深層肌肉（頭前直肌和頭長肌）可能在顱骨開始離開脊柱時附著於顱底。小心不要損傷咽後表面，用剪刀切斷這些肌肉。
 
-**8.** 辨識**交感神經幹（sympathetic trunk）**和**頸上交感神經節（superior cervical sympathetic ganglion）**，位於頸椎椎體前面（圖 7.61）：
+**8.** 辨識**交感神經幹**（sympathetic trunk）和**頸上交感神經節（superior cervical sympathetic ganglion）**，位於頸椎椎體前面（圖 7.61）：
 *[G 781 | L 310 | N 29 | C 541]*
 
-   - 在左側，辨識**頸內神經（internal carotid nerve）**，從頸上交感神經節上端延伸到頸內动脉。在左側，僅在頸上神經節上方切斷頸內神經，讓交感神經幹附著於脊柱。
+   - 在左側，辨識**頸內神經（internal carotid nerve）**，從頸上交感神經節上端延伸到頸內動脈。在左側，僅在頸上神經節上方切斷頸內神經，讓交感神經幹附著於脊柱。
    - 在右側，保留頸內神經完整，將交感神經幹和頸上交感神經節與頭部及頸部內臟一起向後牽開。
 
-**9.** 從後方檢查顱底，找到附著於寰枕關節的**寰椎（C1）**殘餘。如果有 C1 殘餘，用骨剪移除它們。
+**9.** 從後方檢查顱底，找到附著於寰枕關節的**寰椎**（C1）殘餘。如果有 C1 殘餘，用骨剪移除它們。
 
 #### 椎前和外側椎骨區（Prevertebral and Lateral Vertebral Regions）
 *[G 780 | L 310 | N 129 | R 184 | C 534]*
@@ -1794,9 +1794,9 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 > **臨床重點**：頸交感神經節（ Cervical Sympathetic Ganglia）——頸下神經節常與第一胸交感神經節融合，形成**星狀神經節（stellate ganglion）**。星狀神經節阻滯常用於治療上肢交感神經相關疾病，如反射性交感神經萎縮症（CRPS）和雷諾現象。
 
-**3.** 辨識**頭長肌（longus colli）**、**頭外側直肌（longus capitis）**和**前斜角肌（anterior scalene muscle）**（圖 7.61）。複習頸神經 C5 到 C8 前支對臂叢的組成。
+**3.** 辨識**頭長肌（longus colli）**、**頭外側直肌**（longus capitis）和**前斜角肌（anterior scalene muscle）**（圖 7.61）。複習頸神經 C5 到 C8 前支對臂叢的組成。
 
-**4.** 追蹤**椎动脉（vertebral artery）**進入頸椎 C6 橫突孔，觀察它從寰椎（C1）橫突孔穿出的地方。椎动脉在橫突孔內受到良好保護。
+**4.** 追蹤**椎動脈**（vertebral artery）進入頸椎 C6 橫突孔，觀察它從寰椎（C1）橫突孔穿出的地方。椎動脈在橫突孔內受到良好保護。
 
 ### Dissection Follow-up
 
@@ -1818,7 +1818,7 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 - **肌層**——由外層環形部和內層縱行部組成
 - **黏膜層**——有厚的黏膜下層，構成咽顱底筋膜
 
-解剖順序如下：從後方解剖咽外表面。辨識咽神經叢，界定咽縮肌的邊界。辨識莖突咽肌和舌咽神經。檢查頸动脉鞘內容物，並從顱底追蹤腦神經 IX、X、XI 和 XII 到它們的分布區。研究交感神經幹。
+解剖順序如下：從後方解剖咽外表面。辨識咽神經叢，界定咽縮肌的邊界。辨識莖突咽肌和舌咽神經。檢查頸動脈鞘內容物，並從顱底追蹤腦神經 IX、X、XI 和 XII 到它們的分布區。研究交感神經幹。
 
 ### Dissection Instructions
 
@@ -1828,13 +1828,13 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 **2.** 辨識**下咽縮肌（inferior pharyngeal constrictor muscle）**。下咽縮肌的前方附著於甲狀軟骨的斜線和環狀軟骨外側面（圖 7.62B）。下咽縮肌的後方附著於**咽縫（pharyngeal raphe）**（圖 7.62A）。
 
-**3.** 辨識**中咽縮肌（middle pharyngeal constrictor muscle）**。中咽縮肌的前方附著於**舌骨大角（greater horn of the hyoid bone）**和**莖突舌骨韌帶（stylohyoid ligament）**下部（圖 7.62B）。中咽縮肌的後方附著於咽縫。注意中咽縮肌的下部位於下咽縮肌的深面。
+**3.** 辨識**中咽縮肌（middle pharyngeal constrictor muscle）**。中咽縮肌的前方附著於**舌骨大角**（greater horn of the hyoid bone）和**莖突舌骨韌帶**（stylohyoid ligament）下部（圖 7.62B）。中咽縮肌的後方附著於咽縫。注意中咽縮肌的下部位於下咽縮肌的深面。
 
 **4.** 在中咽縮肌上方，辨識**上咽縮肌（superior pharyngeal constrictor muscle）**。上咽縮肌的前方附著於**顳顎韌帶（pseudomandibular raphe）**，後方附著於咽縫和枕骨結節（圖 7.62A）。注意上咽縮肌的下部位於中咽縮肌的深面。
 
-**5.** 用鈍性解剖界定上咽縮肌的上邊界。**咽顱底筋膜（pharyngobasilar fascia）**是緻密結締組織膜，將上咽縮肌上緣附著於顱底。
+**5.** 用鈍性解剖界定上咽縮肌的上邊界。**咽顱底筋膜**（pharyngobasilar fascia）是緻密結締組織膜，將上咽縮肌上緣附著於顱底。
 
-**6.** **莖突咽肌（stylopharyngeus muscle）**上方附著於莖突內側面，下方附著於咽壁內面。它穿過上咽縮肌和中咽縮肌之間進入咽壁（圖 7.62A）。莖突咽肌由**舌咽神經（IX）**支配。
+**6.** **莖突咽肌**（stylopharyngeus muscle）上方附著於莖突內側面，下方附著於咽壁內面。它穿過上咽縮肌和中咽縮肌之間進入咽壁（圖 7.62A）。莖突咽肌由**舌咽神經**（IX）支配。
 
 **7.** 找莖突咽肌的方法：首先觸摸舌骨大角。在舌骨大角上方約一橫指寬處，用鈍性解剖找到莖突咽肌的下端，在此穿過上咽縮肌和中咽縮肌之間。
 
@@ -1849,12 +1849,12 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 > **臨床重點**：咽神經叢（Pharyngeal Plexus）——咽神經叢位於咽後外側壁，接受來自迷走神經的運動纖維（支配咽縮肌，影響吞嚥）和來自舌咽神經的感覺纖維（支配咽黏膜感覺）。咽部感染或腫瘤可能影響此神經叢，導致吞嚥困難和咽反射減弱。
 
-**11.** 檢查**甲狀腺（thyroid gland）**和**甲狀旁腺（parathyroid glands）**的前面。
+**11.** 檢查**甲狀腺**（thyroid gland）和**甲狀旁腺**（parathyroid glands）的前面。
 
-**12.** 辨識**舌咽神經（IX）**、**迷走神經（X）**和**副神經（XI）**在它們離開頸靜脈孔處，位於**頸內靜脈（internal jugular vein）**內側（圖 7.63A）。向下追蹤每條神經，觀察：
-   - **舌咽神經（IX）**——在接近莖突咽肌時，穿過頸內和頸外动脉之間。
-   - **迷走神經（X）**——在頸动脉鞘內，位於頸內动脉和頸內靜脈後方。從顱底追蹤迷走神經到胸部。**喉上神經（laryngeal nerve）**在顱底下方約 2.5 cm 處從迷走神經發出。追蹤**喉上神經（superior laryngeal nerve）**的分支到喉（圖 7.63B）。
-   - **副神經（XI）**——通常穿過頸內靜脈和頸內动脉之間，到達胸鎖乳突肌深面（圖 7.63A）。
+**12.** 辨識**舌咽神經（IX）**、**迷走神經**（X）和**副神經**（XI）在它們離開頸靜脈孔處，位於**頸內靜脈**（internal jugular vein）內側（圖 7.63A）。向下追蹤每條神經，觀察：
+   - **舌咽神經（IX）**——在接近莖突咽肌時，穿過頸內和頸外動脈之間。
+   - **迷走神經（X）**——在頸動脈鞘內，位於頸內動脈和頸內靜脈後方。從顱底追蹤迷走神經到胸部。**喉上神經**（laryngeal nerve）在顱底下方約 2.5 cm 處從迷走神經發出。追蹤**喉上神經**（superior laryngeal nerve）的分支到喉（圖 7.63B）。
+   - **副神經（XI）**——通常穿過頸內靜脈和頸內動脈之間，到達胸鎖乳突肌深面（圖 7.63A）。
 
 **13.** 辨識**舌下神經（XII）**，在下頜下三角追蹤其向後的路徑。
 
@@ -1866,11 +1866,11 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 **2.** 在大體標本中，辨識寰椎橫韌帶及其與齒突的關係。
 
-**3.** 複習椎动脉穿過頸椎橫突孔的路徑。
+**3.** 複習椎動脈穿過頸椎橫突孔的路徑。
 
 ## 甲頸交感神經節與血管運動
 
-**11.** 從後面觀察 **頸动脉鞘（carotid sheath）** 的內容物（圖 7.63A）。沿 **頸内動脉（internal carotid artery）** 向上追蹤至可能的最遠處。注意 **頸内靜脉（internal jugular vein）** 位於頸内動脉的外側。
+**11.** 從後面觀察 **頸動脈鞘（carotid sheath）** 的內容物（圖 7.63A）。沿 **頸內動脈（internal carotid artery）** 向上追蹤至可能的最遠處。注意 **頸內靜脈（internal jugular vein）** 位於頸內動脈的外側。
 
 > **臨床重點**：扁桃腺肥大稱為**腺樣體（adenoids）**。腺樣體會阻礙空氣從鼻腔流經鼻咽的通道，使口腔呼吸成為必要。
 
@@ -1942,11 +1942,11 @@ Pharyngeal plexus
 
 **7.** 從上至下鋸開顱骨。從**雞冠（crista galli）** 外側開始（鋸片側面應觸及雞冠），並保持鋸片靠近鼻中隔。切過鼻骨、額骨、篩骨、蝶骨體、鞍背、枕骨基底部及硬腭。當鋸片進入枕骨大孔時停止。此時先不要切割舌頭或下頜骨。
 
-沿 **頸内動脉（internal carotid artery）** 向上追蹤至顱底（圖 7.63B）。注意 **舌下神經（hypoglossal nerve）** 從頸内、外動脉的外側通過，但位於頸内靜脉的內側。
+沿 **頸內動脈（internal carotid artery）** 向上追蹤至顱底（圖 7.63B）。注意 **舌下神經（hypoglossal nerve）** 從頸內、外動脈的外側通過，但位於頸內靜脈的內側。
 
-**14.** 在大體標本的右側，確認 **上頸部交感神經節（superior cervical sympathetic ganglion）** 與交感神經幹位於頸动脉鞘的後方及內側（圖 7.63A）。
+**14.** 在大體標本的右側，確認 **上頸部交感神經節（superior cervical sympathetic ganglion）** 與交感神經幹位於頸動脈鞘的後方及內側（圖 7.63A）。
 
-**15.** 在標本的右側，辨識 **頸内神經（internal carotid nerve）**，此神經從上頸部交感神經節的上端發出，走向頸内動脉。
+**15.** 在標本的右側，辨識 **頸內神經（internal carotid nerve）**，此神經從上頸部交感神經節的上端發出，走向頸內動脈。
 
 *LWW Atlas 317*
 
@@ -2033,7 +2033,7 @@ Lacrimal bone
 
 **3.** 追蹤以下顱神經從後顱窩至其分布區域：舌咽神經（IX）、迷走神經（X）、副神經（XI）及舌下神經（XII）。
 
-**4.** 複習頸动脉鞘內容物的關係。
+**4.** 複習頸動脈鞘內容物的關係。
 
 **5.** 複習咽各部分的邊界及內容物。
 
@@ -2047,7 +2047,7 @@ Grant's Atlas 796 | LWW Atlas 317 | Netter's 66 | Color Atlas 163 | Clemente's 6
 
 ### Dissection Overview（解剖概覽）
 
-鼻腔有左、右兩個。**鼻孔（naris）** 是鼻腔的前入口。後方，每個鼻腔通過 **後鼻孔（choana）** 開口於鼻咽。鼻腔黏膜直接附著於骨頭及軟骨上。這些骨頭及軟骨赋予鼻腔壁其特有的輪廓。鼻腔黏膜的上三分之一是嗅覺性的，其餘部分是呼吸性的。鼻腔黏膜血管豐富，能夠充血。
+鼻腔有左、右兩個。**鼻孔（naris）** 是鼻腔的前入口。後方，每個鼻腔通過 **後鼻孔（choana）** 開口於鼻咽。鼻腔黏膜直接附著於骨頭及軟骨上。這些骨頭及軟骨賦予鼻腔壁其特有的輪廓。鼻腔黏膜的上三分之一是嗅覺性的，其餘部分是呼吸性的。鼻腔黏膜血管豐富，能夠充血。
 
 解剖順序如下：首先研究鼻子及鼻軟骨。檢查並移除鼻中隔。學習鼻腔外側壁的特徵。辨識副鼻竇的開口。打開上頜竇並檢查其內容物。
 
@@ -2067,11 +2067,11 @@ Grant's Atlas 796 | LWW Atlas 317 | Netter's 66 | Color Atlas 163 | Clemente's 6
 
 #### External Nose（外鼻）Grant's Atlas 696 | Netter's 35 | Color Atlas 49 | Clemente's 613
 
-**1.** 在大體標本上，觸摸 **鼻骨（nasal bone）**。在鼻骨的下方觸摸 **外側鼻軟骨（lateral nasal cartilage）**（圖 7.67）。外側鼻軟骨赋予鼻樑形狀。
+**1.** 在大體標本上，觸摸 **鼻骨（nasal bone）**。在鼻骨的下方觸摸 **外側鼻軟骨（lateral nasal cartilage）**（圖 7.67）。外側鼻軟骨賦予鼻樑形狀。
 
 **2.** 外側鼻軟骨是 **鼻中隔軟骨（septal cartilage）** 的延伸。鼻中隔軟骨分隔左、右鼻腔並構成鼻中隔的前部。
 
-**3.** 在鼻中隔軟骨的外側是 **鼻翼軟骨（alar cartilage）**（圖 7.67）。鼻翼軟骨赋予鼻孔內側的形狀。
+**3.** 在鼻中隔軟骨的外側是 **鼻翼軟骨（alar cartilage）**（圖 7.67）。鼻翼軟骨賦予鼻孔內側的形狀。
 
 Sphenoid bone: sphenoidal sinus
 Sphenoidal sinus
@@ -2137,7 +2137,7 @@ Sphenopalatine
 Incisive canal
 Anterior ethmoidal nerve (V1)
 
-**圖 7.69** 鼻中隔黏膜的神經與動脉供應。左側中隔如圖所示。
+**圖 7.69** 鼻中隔黏膜的神經與動脈供應。左側中隔如圖所示。
 
 Sphenoidal sinus
 Opening of the pharyngotympanic tube
@@ -2320,7 +2320,7 @@ THE HEAD AND NECK 265
 - 軟腭的強度來自 **腭腱膜（palatine aponeurosis）**。
 - 軟腭的活動性來自附著其後三分之一的肌肉。
 
-**3.** 使用鈍性解剖從腭舌褶移除黏膜，辨識位於褶內的 **腭舌肌（palatoglossus muscle）**（圖 7.77）。腭舌肌的上附著處是腭腱膜，下附著處是舌的外側。腭舌肌提升舌頭並压低軟腭。
+**3.** 使用鈍性解剖從腭舌褶移除黏膜，辨識位於褶內的 **腭舌肌（palatoglossus muscle）**（圖 7.77）。腭舌肌的上附著處是腭腱膜，下附著處是舌的外側。腭舌肌提升舌頭並壓低軟腭。
 
 **4.** 從腭咽褶移除黏膜，辨識 **腭咽肌（palatopharyngeus muscle）**（圖 7.77）。腭咽肌的上附著處是硬腭及腭腱膜，下附著處是甲狀軟骨及咽壁。腭咽肌在吞嚥時提升喉。
 
@@ -2342,9 +2342,9 @@ THE HEAD AND NECK 265
 
 *Grant's Atlas 689 | Netter's 52 | Color Atlas 147 | Clemente's 620*
 
-**13.** 辨識大腭神經及動脉從大腭孔出來的位置（圖 7.78）。使用鈍性解剖向前追蹤它們。注意 **鼻腭神經（nasopalatine nerve）** 及 **蝶齶動脉（sphenopalatine artery）** 的末端供應硬腭前部的黏膜（圖 7.78）。
+**13.** 辨識大腭神經及動脈從大腭孔出來的位置（圖 7.78）。使用鈍性解剖向前追蹤它們。注意 **鼻腭神經（nasopalatine nerve）** 及 **蝶齶動脈（sphenopalatine artery）** 的末端供應硬腭前部的黏膜（圖 7.78）。
 
-**14.** 在大腭神經的後方，辨識 **小腭神經及動脉（lesser palatine nerve and artery）**。使用鈍性解剖追蹤它們至軟腭，供應該處。
+**14.** 在大腭神經的後方，辨識 **小腭神經及動脈（lesser palatine nerve and artery）**。使用鈍性解剖追蹤它們至軟腭，供應該處。
 
 *Tonsillar Bed（扁桃體窩）Grant's Atlas 802 | LWW Atlas 318 | Netter's 64 | Color Atlas 147 | Clemente's 620*
 
@@ -2386,18 +2386,18 @@ GRANT'S DISSECTOR
 
 *Sphenopalatine Foramen and Pterygopalatine Fossa（蝶齶孔與翼齶窩）Grant's Atlas 689 | LWW Atlas 340 | Netter's 41 | Color Atlas 147 | Clemente's 616*
 
-**1.** 不要解剖外側鼻腔壁的動脉網絡，但使用圖譜學習以下蝶齶動脉的分支：
+**1.** 不要解剖外側鼻腔壁的動脈網絡，但使用圖譜學習以下蝶齶動脈的分支：
 
-¥ **後外側鼻動脉（Posterior lateral nasal arteries）**——至外側壁
+¥ **後外側鼻動脈（Posterior lateral nasal arteries）**——至外側壁
 ¥ **後隔支（Posterior septal branch）**——至鼻中隔上部
 
 **2.** 從鼻腔外側壁的後部移除黏膜。
 
 **3.** 使用探針定位 **蝶齶孔（sphenopalatine foramen）**，它位於中鼻甲的後端（圖 7.79）。將探針插入蝶齶孔，向下朝向大腭孔方向。用探針向內側拉，擊破大腭管的內側壁。
 
-**4.** 在大腭管中辨識 **大腭神經（greater palatine nerve）**、**小腭神經（lesser palatine nerve）** 及 **下行腭動脉（descending palatine artery）**（圖 7.80）。下行腭動脉是上頜動脉的終末分支之一。
+**4.** 在大腭管中辨識 **大腭神經（greater palatine nerve）**、**小腭神經（lesser palatine nerve）** 及 **下行腭動脈（descending palatine artery）**（圖 7.80）。下行腭動脈是上頜動脈的終末分支之一。
 
-**5.** 在大腭管的下端，使用細探針或針分離神經與血管。注意下行腭動脉分支形成大腭動脉及小腭動脉（圖 7.80）。
+**5.** 在大腭管的下端，使用細探針或針分離神經與血管。注意下行腭動脈分支形成大腭動脈及小腭動脈（圖 7.80）。
 
 **6.** 將細探針置於大腭神經與小腭神經之間，向上滑動直到遇到阻力。這是 **翼齶神經節（pterygopalatine ganglion）** 的下界（圖 7.80）。翼齶神經節是面神經（VII）節前軸突的突觸位置，這些軸突首先走行於岩大神經，然後走行於翼管神經。翼齶神經節發出的節後軸突分布於上頜神經（V₂）的分支。翼齶神經節刺激鼻腔、副鼻竇、鼻咽、口腔頂及軟腭黏膜的分泌。翼齶神經節也刺激淚腺。
 
@@ -2407,10 +2407,10 @@ GRANT'S DISSECTOR
 
 **9.** 翻轉標本，從外側接近。在顳下窩深處，辨識：
 
-¥ **上頜動脉（Maxillary artery）**——深入走向翼上頜裂。在翼上頜裂附近，上頜動脉發出：
-¥ **蝶齶動脉（Sphenopalatine artery）**——穿過翼齶窩，然後穿過蝶齶孔進入鼻腔
-¥ **下行腭動脉（Descending palatine artery）**——下降進入大腭管，從內側與之解剖
-¥ **眶下動脉（Infraorbital artery）**——穿過眶下裂進入眶下管，在面部眶下孔處出來
+¥ **上頜動脈（Maxillary artery）**——深入走向翼上頜裂。在翼上頜裂附近，上頜動脈發出：
+¥ **蝶齶動脈（Sphenopalatine artery）**——穿過翼齶窩，然後穿過蝶齶孔進入鼻腔
+¥ **下行腭動脈（Descending palatine artery）**——下降進入大腭管，從內側與之解剖
+¥ **眶下動脈（Infraorbital artery）**——穿過眶下裂進入眶下管，在面部眶下孔處出來
 ¥ **三叉神經的上頜分支（V₂）**——從圓孔走向眶下裂。上頜分支穿過翼齶窩，發出翼齶分支，這些分支形成大腭神經及小腭神經。
 
 Musculus uvulae
@@ -2460,7 +2460,7 @@ Nasopalatine nerve
 Anterior ethmoidal
 Olfactory bulb
 
-**圖 7.80** 鼻腔外側壁黏膜的神經與動脉供應。翼齶神經節。
+**圖 7.80** 鼻腔外側壁黏膜的神經與動脈供應。翼齶神經節。
 
 ---
 
@@ -2470,7 +2470,7 @@ Olfactory bulb
 
 **2.** 複習三叉神經上頜分支以下分支的分布：大腭神經、小腭神經、鼻腭神經及眶下神經。
 
-**3.** 返回頸部的頸动脉三角，向上追蹤頸外動脉至顳下窩。複習上頜動脉的起源及其通過顳下窩的走行。複習先前解剖的上頜動脉的所有分支。使用圖解複習上頜動脉的終末分支（後上頜眶下、下行腭及蝶齶）及在已解剖處複習這些分支。
+**3.** 返回頸部的頸動脈三角，向上追蹤頸外動脈至顳下窩。複習上頜動脈的起源及其通過顳下窩的走行。複習先前解剖的上頜動脈的所有分支。使用圖解複習上頜動脈的終末分支（後上頜眶下、下行腭及蝶齶）及在已解剖處複習這些分支。
 
 **4.** 複習移動軟腭的肌肉。陳述其附著處及作用。
 
@@ -2478,7 +2478,7 @@ Olfactory bulb
 
 **6.** 複習咽後表面的咽神經叢，牢記其在咽黏膜及咽與軟腭肌肉神經支配中的作用。
 
-**7.** 使用解剖標本及圖解複習舌咽神經從頸靜脉孔至舌後三分之一的走行。
+**7.** 使用解剖標本及圖解複習舌咽神經從頸靜脈孔至舌後三分之一的走行。
 
 **8.** 牢記軟腭肌肉的神經支配規律：軟腭的五塊肌肉由迷走神經（X）通過咽神經叢支配：咽鼓管咽肌、提腭帆肌、腭舌肌、腭咽肌及懸雍垂肌。張腭帆肌由三叉神經的下頜分支（V₃）支配。
 
@@ -2527,7 +2527,7 @@ Olfactory bulb
 - **舌下褶（Sublingual fold, plica sublingualis）**
 - **舌下阜（Sublingual caruncle）**
 - **頜下腺管的開口（Opening of submandibular duct）**——在舌下阜上
-- **舌深靜脉（Deep lingual veins）**——在舌繫帶兩側可見
+- **舌深靜脈（Deep lingual veins）**——在舌繫帶兩側可見
 
 ### Dissection Instructions（解剖指示）
 
@@ -2603,7 +2603,7 @@ Bisection of the Tongue and Mandible
 
 *[G 685; L 333; N 60; R 149; C 629]*
 
-**12.** 返回頸动脉三角，找到舌動脉從頸外動脉發出的位置（圖 7.83）。追蹤舌動脉直至其穿過舌骨舌肌內側。當舌下動脉分支發出後，舌動脉的名稱改為 **舌深動脉（deep lingual artery）**。舌深動脉通常位於舌頭下表面5毫米以內。
+**12.** 返回頸動脈三角，找到舌動脈從頸外動脈發出的位置（圖 7.83）。追蹤舌動脈直至其穿過舌骨舌肌內側。當舌下動脈分支發出後，舌動脈的名稱改為 **舌深動脈（deep lingual artery）**。舌深動脈通常位於舌頭下表面5毫米以內。
 
 **13.** 舌頭的內在肌肉及三塊外在肌肉（莖突舌肌、頦舌肌及舌骨舌肌）都由舌下神經（XII）支配。
 
@@ -2637,11 +2637,11 @@ THE HEAD AND NECK 271
 
 **6.** 找到頜下神經節並陳述其功能。
 
-**7.** 追蹤舌下神經從顱底至舌頭，注意其與動脉及肌肉的關係。
+**7.** 追蹤舌下神經從顱底至舌頭，注意其與動脈及肌肉的關係。
 
 **8.** 將舌頭的肌肉分為外在及內在兩組。陳述每塊外在肌肉的附著處、神經支配及作用。
 
-**9.** 使用圖解及解剖標本複習面動脉及舌動脉的起源及走行。
+**9.** 使用圖解及解剖標本複習面動脈及舌動脈的起源及走行。
 
 ---
 
@@ -2703,7 +2703,7 @@ THE HEAD AND NECK 273
   - 甲狀舌骨肌（Thyrohyoid muscle）
 ¥ 舌骨上肌：
 ¥ 喉上神經的內側支
-¥ 喉上動脉
+¥ 喉上動脈
 ¥ 喉上神經的外側支
 
 **2.** 在喉的外表面，識別 **環甲肌（Cricothyroid muscle）**。環甲肌的下附著處是環狀軟骨的外側面，其上附著處是甲狀軟骨的下緣。環甲肌使甲狀軟骨向前傾斜，使聲帶拉長。環甲肌由喉上神經的外側支支配。
@@ -2765,7 +2765,7 @@ weight: 4070
 
 **11.** 辨識**thyroarytenoid muscle**，位於**lateral cricoarytenoid muscle**的上方（圖7.85）。**Thyroarytenoid muscle**的前方附著處為甲狀軟骨的內面，後方附著處為**arytenoid cartilage**的前面。**Thyroarytenoid muscle**使**arytenoid cartilage**向前傾斜，進而**放鬆聲帶**。
 
-**12.** **Vocalis muscle**無法在解剖中看到。**Vocalis muscle**由**thyroarytenoid muscle**的內側纖維所形成。**Vocalis muscle**附著於**vocal ligament**，能夠**調節局部聲帶的张力**，進而**调节音高**。
+**12.** **Vocalis muscle**無法在解剖中看到。**Vocalis muscle**由**thyroarytenoid muscle**的內側纖維所形成。**Vocalis muscle**附著於**vocal ligament**，能夠**調節局部聲帶的張力**，進而**調節音高**。
 
 **13.** 其他細小的肌肉（**thyroepiglottic muscle**和**aryepiglottic muscle**）位於**thyroarytenoid muscle**的上方。不必嘗試解剖這些肌肉。
 
@@ -2812,7 +2812,7 @@ weight: 4070
 
 ## 解剖概論
 
-耳由三部分組成：**external ear（外耳）**、**middle ear（中耳）**和**internal ear（內耳）**。**External ear**包括**auricle（耳廓）**和**external acoustic meatus（外耳道）**。**Middle ear**位於顳骨的**tympanic cavity（鼓室）**內。**Ossicles（聽小骨）**位於中耳。**Internal ear（前庭聽覺器官）**是耳的神經學部分，位於顳骨**petrous portion（岩部）**內。
+耳由三部分組成：**external ear（外耳）**、**middle ear**（中耳）和**internal ear（內耳）**。**External ear**包括**auricle**（耳廓）和**external acoustic meatus（外耳道）**。**Middle ear**位於顳骨的**tympanic cavity**（鼓室）內。**Ossicles**（聽小骨）位於中耳。**Internal ear**（前庭聽覺器官）是耳的神經學部分，位於顳骨**petrous portion**（岩部）內。
 
 解剖順序如下：檢查外耳的各個部分。**Facial nerve**將從後顱窩追蹤至**internal acoustic meatus**，並移除鼓室的頂板。將辨識聽小骨，並移除砧骨。將切割顳骨以顯露鼓室的內側壁和外側壁。
 
@@ -2832,9 +2832,9 @@ weight: 4070
 
 **3.** 檢查**epiglottis（會厭）**，注意其在吞嚥時向後移動以關閉喉入口。
 
-**4.** 檢查覆蓋喉內部的黏膜，辨識**vestibular fold（室襞/假聲帶）**和**vocal fold（聲帶/真聲帶）**。**Vocal ligament（聲韌帶）**位於聲帶內部。
+**4.** 檢查覆蓋喉內部的黏膜，辨識**vestibular fold**（室襞/假聲帶）和**vocal fold（聲帶/真聲帶）**。**Vocal ligament**（聲韌帶）位於聲帶內部。
 
-**5.** 檢查**ventricle（竇）**。竇可能延伸出一個稱為**saccule（盲囊）**的隱窩。
+**5.** 檢查**ventricle（竇）**。竇可能延伸出一個稱為**saccule**（盲囊）的隱窩。
 
 **6.** 複習喉部的神經支配：
 
@@ -2878,13 +2878,13 @@ weight: 4070
 - **Antitragus（對耳屏）**
 - **Lobule of the auricle（耳垂）**
 
-**2.** 注意**auricular cartilage（耳廓軟骨）**（圖7.88B）賦予耳廓其形狀。耳垂沒有軟骨。觸摸自己的耳廓軟骨。通過觸摸，確認耳廓軟骨與**external acoustic meatus（外耳道）**軟骨相連續。
+**2.** 注意**auricular cartilage（耳廓軟骨）**（圖7.88B）賦予耳廓其形狀。耳垂沒有軟骨。觸摸自己的耳廓軟骨。通過觸摸，確認耳廓軟骨與**external acoustic meatus**（外耳道）軟骨相連續。
 
 **3.** **External acoustic meatus**始於耳甲的最深處，終於**tympanic membrane（鼓膜）**（成人距離約2.5公分）。外耳道外三分之一段的管壁為軟骨性，內三分之二段為骨性。
 
 **4.** 注意**external acoustic meatus**呈S形，首先向後上方彎曲，然後向前下方彎曲。檢查時，通過向上、向外、向後拉動耳廓來拉直外耳道。
 
-**5.** 研究鼓膜外表面的插圖，並將其表面特徵與位於中耳的結構联系起来。
+**5.** 研究鼓膜外表面的插圖，並將其表面特徵與位於中耳的結構聯系起來。
 
 *[G 712; L 361; N 93; R 126; C 659]*
 
@@ -2894,15 +2894,15 @@ weight: 4070
 
 *[G 714; L 360; N 97; R 130; C 667]*
 
-> **臨床重點**：中耳是位於顳骨內的充氣空間，經鼓膜與外耳道相隔，經骨板（tegmen tympani）與顱中窩相隔。中耳通過**pharyngotympanic tube（咽鼓管）**與鼻咽相通，這解釋了上呼吸道感染如何導致中耳炎（中耳感染）。
+> **臨床重點**：中耳是位於顳骨內的充氣空間，經鼓膜與外耳道相隔，經骨板（tegmen tympani）與顱中窩相隔。中耳通過**pharyngotympanic tube**（咽鼓管）與鼻咽相通，這解釋了上呼吸道感染如何導致中耳炎（中耳感染）。
 
-**1.** 此解剖方法適用於脫鈣顳骨標本。若有合适的動力工具，亦可用於正常鈣化顳骨。切割骨質時請配戴護目鏡。
+**1.** 此解剖方法適用於脫鈣顳骨標本。若有合適的動力工具，亦可用於正常鈣化顳骨。切割骨質時請配戴護目鏡。
 
-**2.** 鼓室是顳骨內的充氣空間。鼓室将通过移除顱中窩底的**tegmen tympani**部分來顯露。
+**2.** 鼓室是顳骨內的充氣空間。鼓室將通過移除顱中窩底的**tegmen tympani**部分來顯露。
 
 **3.** 取得脫鈣顳骨標本。若標本的中顱窩仍有**dura mater（硬腦膜）**，將其從顳骨上面游離。從顳骨岩部的上界開始，向前方向遊離dura mater。
 
-**4.** 在**groove for the greater petrosal nerve（岩大神經溝）**中尋找**greater petrosal nerve（岩大神經）**（圖7.87和7.90）。注意**greater petrosal nerve**位於dura mater和骨質之間。
+**4.** 在**groove for the greater petrosal nerve**（岩大神經溝）中尋找**greater petrosal nerve（岩大神經）**（圖7.87和7.90）。注意**greater petrosal nerve**位於dura mater和骨質之間。
 
 ---
 
@@ -2945,7 +2945,7 @@ weight: 4070
 
 - **外側壁**——鼓膜
 - **後壁**——**aditus（入口）**，通往乳突氣房的開口
-- **內側壁**——**promontory（岬部）**和容納鐙骨底板的**oval window（前庭窗）**
+- **內側壁**——**promontory**（岬部）和容納鐙骨底板的**oval window（前庭窗）**
 - **前壁**——咽鼓管的開口
 - **上壁**——**tegmen tympani（鼓室蓋）**
 - **下壁**——鼓室底，與頸靜脈窩和頸靜脈球密切相鄰
@@ -2954,7 +2954,7 @@ weight: 4070
 
 ### 圖 7.89 說明
 
-- **Medial wall（內側壁）**：圓窗、鐙骨位於前庭窗、**tensor tympani m.**的肌腱、鼓室叢
+- **Medial wall（內側壁）**：圓窗、鐙骨位於前庭窗、**tensor tympani m.** 的肌腱、鼓室叢
 - **Anterior wall（前壁）**：**Tensor tympani m.**、咽鼓管
 - **Lateral wall（外側壁，敞開）**：鼓膜、**Chorda tympani**
 - **Posterior wall（後壁）**：錐隆起、鼓室蓋
@@ -2966,25 +2966,25 @@ weight: 4070
 
 **5.** 參考鼓室中耳的示意圖，並確認鼓室的各個壁。
 
-**6.** 轉向顳骨標本（圖7.90）。在後顱窩，識別**facial nerve (VII)**和**vestibulocochlear nerve (VIII)**進入**internal acoustic meatus**的部位。
+**6.** 轉向顳骨標本（圖7.90）。在後顱窩，識別**facial nerve** (VII)和**vestibulocochlear nerve **(VIII)進入**internal acoustic meatus**的部位。
 
 **7.** 使用解剖刀移除**internal acoustic meatus**的頂板，並追蹤**facial nerve**和**vestibulocochlear nerve**向外側通過**internal acoustic meatus**的路徑。切割時保持在神經的上方（圖7.90）。
 
 *[G 715; L 362; N 94; Clemente's 667]*
 
-**8.** 追蹤**facial nerve**向外側直到其突然向後轉彎處。在此彎曲處識別**geniculate ganglion（膝神經節）**和**greater petrosal nerve**的起源（圖7.90）。**Geniculate ganglion**含有感覺神經元的細胞體。**Greater petrosal nerve**攜帶節前副交感纖維至**pterygopalatine ganglion（翼齶神經節）**，支配鼻黏膜和上口腔黏膜以及淚腺。節前副交感神經纖維不在**geniculate ganglion**換元。
+**8.** 追蹤**facial nerve**向外側直到其突然向後轉彎處。在此彎曲處識別**geniculate ganglion**（膝神經節）和**greater petrosal nerve**的起源（圖7.90）。**Geniculate ganglion**含有感覺神經元的細胞體。**Greater petrosal nerve**攜帶節前副交感纖維至**pterygopalatine ganglion（翼齶神經節）**，支配鼻黏膜和上口腔黏膜以及淚腺。節前副交感神經纖維不在**geniculate ganglion**換元。
 
-**9.** **Greater petrosal nerve**在顳骨內向前內側走行，並在**hiatus for the greater petrosal nerve（岩大神經裂孔）**處出現於顱中窩底。然後它在顳骨表面沿岩大神經溝向下內側走行。**Greater petrosal nerve**進入頸內動脈管。在頸內動脈表面，**greater petrosal nerve**與**deep petrosal nerve（深岩大神經）**會合形成**nerve of the pterygoid canal（翼管神經）**。
+**9.** **Greater petrosal nerve**在顳骨內向前內側走行，並在**hiatus for the greater petrosal nerve**（岩大神經裂孔）處出現於顱中窩底。然後它在顳骨表面沿岩大神經溝向下內側走行。**Greater petrosal nerve**進入頸內動脈管。在頸內動脈表面，**greater petrosal nerve**與**deep petrosal nerve**（深岩大神經）會合形成**nerve of the pterygoid canal（翼管神經）**。
 
 > **臨床重點**：**Facial nerve**在顳骨內的路徑特別重要，因為它是顏面運動中最常見的損傷部位。**Facial nerve**在**geniculate ganglion**後進入**facial canal**，向後外側走行後向下轉彎，通過**stylomastoid foramen**離開顱骨。在顳骨內時，神經炎或創傷可能導致完全性面癱（Bell's palsy），這是急性單側面神經麻痹的最常見原因。
 
 **10.** 不必嘗試追蹤**facial nerve**穿過顳骨的路徑。**Facial nerve**在**geniculate ganglion**進入**facial canal**。它向後外側短距離走行，然後向下轉彎，通過**stylomastoid foramen**離開顱骨。
 
-**11.** **Cochlea（耳蝸）**位於**facial nerve**、**geniculate ganglion**和**greater petrosal nerve**所形成的夾角內，位於**internal acoustic meatus**的前方（圖7.90）。在解剖標本中，根據切割平面，可能看到**cochlea**的**modiolus（蝸軸）**。
+**11.** **Cochlea**（耳蝸）位於**facial nerve**、**geniculate ganglion**和**greater petrosal nerve**所形成的夾角內，位於**internal acoustic meatus**的前方（圖7.90）。在解剖標本中，根據切割平面，可能看到**cochlea**的**modiolus（蝸軸）**。
 
-**12.** **Semicircular canals（半規管）**位於**internal acoustic meatus**後方。半規管在骨質上可見為一系列小孔。
+**12.** **Semicircular canals**（半規管）位於**internal acoustic meatus**後方。半規管在骨質上可見為一系列小孔。
 
-**13.** 要打開鼓室，使用鑷子移除**tegmen tympani**。觀察鼓室內的聽小骨（圖7.90）。注意**malleus（錘骨）**附著於鼓膜，**incus（砧骨）**居中位置，**stapes（鐙骨）**是最內側的聽小骨。從上方容易看到**malleus**和**incus**。**Stapes**位置更靠下方，觀察較困難。
+**13.** 要打開鼓室，使用鑷子移除**tegmen tympani**。觀察鼓室內的聽小骨（圖7.90）。注意**malleus**（錘骨）附著於鼓膜，**incus**（砧骨）居中位置，**stapes**（鐙骨）是最內側的聽小骨。從上方容易看到**malleus**和**incus**。**Stapes**位置更靠下方，觀察較困難。
 
 **14.** 使用細鑷子移除**incus**。保留**malleus**附著於鼓膜（圖7.91）。
 
@@ -3003,13 +3003,13 @@ weight: 4070
 *[G 716; L 363; N 94; R 126; C 664]*
 
 - **Promontory（岬部）**——一個低矮的隆起
-- **Stapes（鐙骨）**——仍附著於**前庭窗（oval window/fenestra vestibuli）**。尋找**stapedius tendon（鐙骨肌腱）**，約1毫米長，從錐隆起延伸至鐙骨。**Stapedius muscle**由**facial nerve (VII)**支配
+- **Stapes（鐙骨）**——仍附著於**前庭窗（oval window/fenestra vestibuli）**。尋找**stapedius tendon（鐙骨肌腱）**，約1毫米長，從錐隆起延伸至鐙骨。**Stapedius muscle**由**facial nerve** (VII)支配
 - **Round window（圓窗，fenestra cochleae）**——位於岬部後下方
-- **Tensor tympani muscle**——向內側附著於咽鼓管和蝶骨，向外側附著於**malleus（錘骨）**的柄部（manubrium）。其肌腱橫跨鼓室。由**trigeminal nerve (V₃)**的下頜支支配
+- **Tensor tympani muscle**——向內側附著於咽鼓管和蝶骨，向外側附著於**malleus**（錘骨）的柄部（manubrium）。其肌腱橫跨鼓室。由**trigeminal nerve** (V₃)的下頜支支配
 
-**19.** 注意鼓室及其相關隱窩和氣房均覆蓋黏膜。**Glossopharyngeal nerve (IX)**支配鼓室黏膜。它在覆蓋岬部黏膜下方形成**tympanic plexus（鼓室叢）**。
+**19.** 注意鼓室及其相關隱窩和氣房均覆蓋黏膜。**Glossopharyngeal nerve **(IX)支配鼓室黏膜。它在覆蓋岬部黏膜下方形成**tympanic plexus（鼓室叢）**。
 
-> **臨床重點**：**Tympanic plexus（鼓室叢）**由**glossopharyngeal nerve (IX)**的分支形成，支配中耳和乳突氣房的黏膜感覺，以及部分鼻咽和咽鼓管黏膜。這解釋了為什麼中耳感染可能引起耳痛，有時疼痛會放射到顳部或下頜（稱為"referred pain"）。
+> **臨床重點**：**Tympanic plexus**（鼓室叢）由**glossopharyngeal nerve** (IX)的分支形成，支配中耳和乳突氣房的黏膜感覺，以及部分鼻咽和咽鼓管黏膜。這解釋了為什麼中耳感染可能引起耳痛，有時疼痛會放射到顳部或下頜（稱為"referred pain"）。
 
 ---
 
@@ -3025,7 +3025,7 @@ weight: 4070
 
 **1.** 使用插圖複習**鼓膜**的外觀。
 
-**2.** 將鼓膜與**malleus**的柄部和**chorda tympani**联系起来。
+**2.** 將鼓膜與**malleus**的柄部和**chorda tympani**聯系起來。
 
 **3.** 複習**facial nerve**從**internal acoustic meatus**到面部肌肉的路徑。
 
@@ -3035,7 +3035,7 @@ weight: 4070
 
 **6.** 複習在**submandibular ganglion**換元的節前副交感軸突的路徑。複習從**submandibular ganglion**發出的節後軸突的分布。
 
-**7.** 複習**glossopharyngeal nerve**的所有分支，包括發出**lesser petrosal nerve（岩小神經）**的分支。
+**7.** 複習**glossopharyngeal nerve**的所有分支，包括發出**lesser petrosal nerve**（岩小神經）的分支。
 
 ---
 
@@ -3065,7 +3065,7 @@ weight: 4070
 ### 圖 7.92 說明
 
 A. **內側壁**：
-- 錐隆起中伸出的**Stapedius m.**肌腱
+- 錐隆起中伸出的**Stapedius m.** 肌腱
 - **Geniculate ganglion**
 - **Facial canal**
 - **Round window（圓窗）**
@@ -3436,7 +3436,7 @@ B. **外側壁（敞開）**：
 - **Glossopharyngeal nerve（舌咽神經）**：241, 241, 245, 278
 - **Glottis（聲門）**：271, 273, 273b
 - **Gluteal aponeurosis（臀筋膜）**：178
-- **Gluteal artery（臀上/下动脉）**：
+- **Gluteal artery（臀上/下動脈）**：
   - Inferior（臀下）：143, 143-144, 160
   - Superior（臀上）：143, 143-144, 160
 - **Gluteal line（臀線）**：180
@@ -3540,14 +3540,14 @@ B. **外側壁（敞開）**：
 
 - **Ileocolic artery（迴結腸動脈）**：109, 109
 - **Ileum（迴腸）**：100, 100, 109, 109, 116
-- **Iliac arteries（髂內/外动脉）**：
+- **Iliac arteries（髂內/外動脈）**：
   - External（髂外）：143, 143, 159
   - Internal（髂內）：143, 143, 159
 - **Iliacus muscle（髂肌）**：121
 - **Iliococcygeus muscle（髂尾肌）**：146, 147, 161, 162
 - **Iliohypogastric nerve（髂腹下神經）**：122
 - **Ilioinguinal nerve（髂腹股溝神經）**：122
-- **Iliolumbar artery（髂腰动脉）**：143, 144, 160
+- **Iliolumbar artery（髂腰動脈）**：143, 144, 160
 - **Iliolumbar ligament（髂腰韌帶）**：126
 - **Iliopsoas muscle（髂腰肌）**：121, 173, 199
 - **Ilium（髂骨）**：6, 125, 198-199
@@ -3607,7 +3607,7 @@ B. **外側壁（敞開）**：
 - **Lambda（人字點）**：220
 - **Lamina papyracea（篩骨紙板）**：246
 - **Large intestine（大腸）**：110-112, 111
-- **Laryngeal artery（喉上/下动脉）**：214
+- **Laryngeal artery（喉上/下動脈）**：214
 - **Laryngeal nerve（喉神經）**：213, 213, 272
   - Recurrent（喉返）：215b, 217
 - **Laryngopharynx（喉咽）**：258
@@ -3648,13 +3648,13 @@ B. **外側壁（敞開）**：
 - **Mandibular foramen（下頜孔）**：230
 - **Mandibular fossa（下頜窩）**：230
 - **Mandibular teeth（下頜牙齒）**：233
-- **Masseteric artery（咬肌动脉）**：233
+- **Masseteric artery（咬肌動脈）**：233
 - **Masseter muscle（咬肌）**：223, 230, 268
 - **Masseter nerve（咬肌神經）**：232
 - **Masseter vessels（咬肌血管）**：232
 - **Mastoid process（乳突）**：211
 - **Maxilla（上頜骨）**：218-219, 219, 246, 268
-- **Maxillary artery（上頜动脉）**：233
+- **Maxillary artery（上頜動脈）**：233
 - **Maxillary sinus（上頜竇）**：262, 263b
 - **Maxillary vein（上頜靜脈）**：227
 - **Medial condyle（內側髁）**：200
@@ -3667,7 +3667,7 @@ B. **外側壁（敞開）**：
   - Posterior（後）：85-86, 85-87
   - Superior（上）：82-84, 83
 - **Membranous urethra（膜部尿道）**：135-136, 136
-- **Meningeal artery（腦膜动脉）**：233, 237
+- **Meningeal artery（腦膜動脈）**：233, 237
 - **Menisci（半月板）**：201
 - **Mental nerve（頦神經）**：225, 233
 - **Mesentery（腸繫膜）**：101
@@ -3676,7 +3676,7 @@ B. **外側壁（敞開）**：
 - **Mesosalpinx（輸卵管繫膜）**：152, 153
 - **Mesovarium（卵巢繫膜）**：152, 153
 - **Metacarpophalangeal joints（掌指關節）**：61, 61, 62
-- **Metatarsal arteries（蹠骨动脉）**：193
+- **Metatarsal arteries（蹠骨動脈）**：193
 - **Metatarsal bones（蹠骨）**：185, 186
 - **Movement terms（運動術語）**：3
 - **Mylohyoid groove（下頜舌骨肌溝）**：230
@@ -3695,7 +3695,7 @@ B. **外側壁（敞開）**：
 - **Neck（頸部）**：205-218
   - Anterior triangle（頸前三角）：209, 209-210
     - Bones and cartilages（骨和軟骨）：209-210
-    - Carotid triangle（頸动脉三角）：211, 212
+    - Carotid triangle（頸動脈三角）：211, 212
     - Muscular triangle（肌三角）：210
     - Submandibular triangle（下頜下三角）：211, 211
     - Submental triangle（頦下三角）：212
@@ -3732,12 +3732,12 @@ B. **外側壁（敞開）**：
 - **Oblique muscle, inferior（。下斜肌）**：251, 251
 - **Obliquus capitis inferior muscle（頭下斜肌）**：14, 15
 - **Obliquus capitis superior muscle（頭上斜肌）**：15, 15
-- **Obturator artery（閉孔动脉）**：143, 143, 160
+- **Obturator artery（閉孔動脈）**：143, 143, 160
 - **Obturator canal（閉膜管）**：146, 147
 - **Obturator externus muscle（閉孔外肌）**：175, 176, 199
 - **Obturator internus muscle（閉孔內肌）**：146, 147, 161, 162
 - **Obturator nerve（閉孔神經）**：122, 168, 175, 176
-- **Occipital artery（枕动脉）**：8, 8, 15, 214
+- **Occipital artery（枕動脈）**：8, 8, 15, 214
 - **Occipital bone（枕骨）**：6, 219, 220, 242, 242, 244, 252-253, 253
 - **Occipital lobe（枕葉）**：240, 240
 - **Occipital nerve（枕神經）**：208
@@ -3746,7 +3746,7 @@ B. **外側壁（敞開）**：
 - **Olfactory bulb and tract（嗅球和嗅束）**：241, 241
 - **Omental foramen（網膜孔）**：102, 102
 - **Omohyoid muscle（肩胛舌骨肌）**：210, 215
-- **Ophthalmic artery（眼动脉）**：241
+- **Ophthalmic artery（眼動脈）**：241
   - Right orbit（右眼眶）：251
 - **Ophthalmic veins（眼靜脈）**：250b
   - Superior（眼上靜脈）：250
@@ -3809,10 +3809,10 @@ B. **外側壁（敞開）**：
 - **Plantar fascia（足底筋膜）**：194, 194
 - **Plantar calcaneocuboid ligament（跟骰足底韌帶）**：203
 - **Plantar calcaneonavicular ligament（跟舟足底韌帶）**：202, 202
-- **Plantar metatarsal arteries（蹠足底动脉）**：193
+- **Plantar metatarsal arteries（蹠足底動脈）**：193
 - **Platysma muscle（頸闊肌）**：28, 207, 207, 222
 - **Pleural cavities（胸膜腔）**：68, 68-69, 69b
-- **Popliteal artery（膕动脉）**：173, 184
+- **Popliteal artery（膕動脈）**：173, 184
 - **Popliteal fossa（膕窩）**：181-184, 182, 183
 - **Popliteal muscle（膕肌）**：184
 - **Popliteus muscle（膕肌）**：186, 187, 188
@@ -3888,7 +3888,7 @@ weight: 7
 **Rectum**（直腸）
 - **anal triangle**（肛門三角），127
 - **external genitalia**（外生殖器），147, 148, 148
-- **iliac artery**（髂动脉），158, 158-159
+- **iliac artery**（髂動脈），158, 158-159
 - **internal genitalia**（內生殖器），154-155
 - **pelvic cavity**（骨盆腔），152-155
 - **pelvic diaphragm**（骨盆膈），161, 162
