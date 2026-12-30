@@ -170,7 +170,7 @@ weight: 5
 
 **6.** 將 ductus deferens 向上追蹤，通過腹股溝管朝向深腹股溝環。注意 ductus deferens 在深腹股溝環處穿過，位於腹壁下血管的外側。
 
-**7.** 用探針將睪丸動脈（testicular artery）與蔓狀靜脈叢分開。睪丸动脉可通過其稍厚的管壁與紆曲的路徑與靜脈區分。
+**7.** 用探針將睪丸動脈（testicular artery）與蔓狀靜脈叢分開。睪丸動脈可通過其稍厚的管壁與紆曲的路徑與靜脈區分。
 
 **8.** 注意感覺神經纖維、自律神經纖維與淋巴管伴隨精索中的血管，但它們太小無法解剖。
 
@@ -336,7 +336,7 @@ weight: 5
 
 **9.** 研究 corpus spongiosum penis 內的海綿狀組織。確認 corpus spongiosum penis 圍繞海綿體尿道。
 
-**10.** 研究 corpus cavernosum penis 內的海綿狀組織（圖 5.13）。辨認靠近海綿狀組織中心的 **deep artery of the penis**。回顧陰莖深动脉來自 internal pudendal artery。
+**10.** 研究 corpus cavernosum penis 內的海綿狀組織（圖 5.13）。辨認靠近海綿狀組織中心的 **deep artery of the penis**。回顧陰莖深動脈來自 internal pudendal artery。
 
 ### 深會陰囊（Deep Perineal Pouch）
 
@@ -351,7 +351,7 @@ weight: 5
 **1.** 用圖示研讀以下內容：
 [G 261; L 285; N 363; C 358]
 
-- **Membranous urethra**——從會陰膜延伸至攝護腺（約 1 cm），是尿道最短、最薄、最窄、最不易扩张的部分。
+- **Membranous urethra**——從會陰膜延伸至攝護腺（約 1 cm），是尿道最短、最薄、最窄、最不易擴張的部分。
 - **External urethral sphincter（sphincter urethrae）muscle**——圍繞膜部尿道的隨意肌（圖 5.16）。當 external urethral sphincter muscle 收縮時，壓迫膜部尿道並阻止尿液流出。
 - **Deep transverse perineal muscle（深會陰橫肌）**（成對）——外側附著於坐骨結節與坐恥骨支，內側附著於會陰體（圖 5.16）。其纖維方向與功能與淺會陰橫肌相同。
 
@@ -373,7 +373,7 @@ weight: 5
 
 **5.** 研究圖示中陰莖深背側靜脈進入骨盆腔並會入攝護腺靜脈叢的路徑。
 
-**6.** 繪製陰莖横切面，顯示海綿狀體、淺筋膜、深筋膜、血管與神經。
+**6.** 繪製陰莖橫切面，顯示海綿狀體、淺筋膜、深筋膜、血管與神經。
 
 **7.** 回顧男性尿道的各部分。
 
@@ -464,7 +464,7 @@ weight: 5
 
 **11.** 觀察**攝護腺（prostate）**（圖 5.18）。攝護腺的尖端向下，底部位於膀胱頸的上方。用圖示研究攝護腺的葉。
 
-**12.** 用圖示研究**攝護腺靜脈叢（prostatic venous plexus）**、**膀胱靜脈叢（vesical venous plexus）**與**直腸靜脈叢（rectal venous plexus）**。所有這些靜脈叢都引流至 internal iliac vein。
+**12.** 用圖示研究**攝護腺靜脈叢（prostatic venous plexus）**、**膀胱靜脈叢**（vesical venous plexus）與**直腸靜脈叢（rectal venous plexus）**。所有這些靜脈叢都引流至 internal iliac vein。
 
 **13.** 在解剖的標本上，觀察在恥骨聯合下方剛好可見的陰莖深背側靜脈。確認陰莖深背側靜脈引流至攝護腺靜脈叢。
 
@@ -476,7 +476,7 @@ weight: 5
 
 **3.** 將 ductus deferens 從附睪追蹤至射精管，回憶其與血管、神經、輸尿管及精囊的關係。
 
-**4.** 參觀有女性大體的解剖台，將**圓韌帶（round ligament of the uterus）**從大陰唇追蹤至、子宮。
+**4.** 參觀有女性大體的解剖台，將**圓韌帶**（round ligament of the uterus）從大陰唇追蹤至、子宮。
 
 **5.** 比較 ductus deferens 與圓韌帶在骨盆中的路徑。
 
@@ -486,7 +486,7 @@ weight: 5
 
 ### 解剖概述
 
-膀胱是尿液的儲存器。空虛時位於骨盆腔內，充盈時延伸到腹腔。膀胱是腹膜外器官，被 endopelvic fascia 包圍。恥骨聯合與膀胱之間有一潛在空間，稱為**恥骨後隙（retropubic space）**或**膀胱前隙（prevesical space）**（圖 5.17）。恥骨後隙充滿脂肪與疏鬆結締組織，以容納膀胱的擴張。**Puboprostatic ligament（恥骨前列腺韌帶）**是筋膜的增厚部，將攝護腺固定於恥骨內面（圖 5.17）。Puboprostatic ligament 定義恥骨後隙的下界。直腸的下三分之一被 endopelvic fascia 包圍。直腸的中、上三分之一部分被腹膜覆蓋（圖 5.17）。
+膀胱是尿液的儲存器。空虛時位於骨盆腔內，充盈時延伸到腹腔。膀胱是腹膜外器官，被 endopelvic fascia 包圍。恥骨聯合與膀胱之間有一潛在空間，稱為**恥骨後隙**（retropubic space）或**膀胱前隙（prevesical space）**（圖 5.17）。恥骨後隙充滿脂肪與疏鬆結締組織，以容納膀胱的擴張。**Puboprostatic ligament**（恥骨前列腺韌帶）是筋膜的增厚部，將攝護腺固定於恥骨內面（圖 5.17）。Puboprostatic ligament 定義恥骨後隙的下界。直腸的下三分之一被 endopelvic fascia 包圍。直腸的中、上三分之一部分被腹膜覆蓋（圖 5.17）。
 
 解剖順序如下：研究膀胱的各部分。研究膀胱的內部。研究直腸與肛管的內部。
 
@@ -507,9 +507,9 @@ weight: 5
 - **Posterior（後面）**——上方被腹膜覆蓋，下方被直腸膀胱隔的 endopelvic fascia 覆蓋。
 - **Inferolateral（ pair）**——被 endopelvic fascia 覆蓋。
 
-**3.** 檢查膀胱壁並注意其厚度。膀胱壁由稱為**逼尿肌（detrusor muscle）**的平滑肌束組成。
+**3.** 檢查膀胱壁並注意其厚度。膀胱壁由稱為**逼尿肌**（detrusor muscle）的平滑肌束組成。
 
-**4.** 在底的內表面辨認**trigone（膀胱三角）**（圖 5.19）。Trigone 的三個角是尿道內口與兩個輸尿管口。尿道內口位於膀胱的最下點。**Interureteric crest（輸尿管間嵴）**是橫跨兩側輸尿管口之間的脊。
+**4.** 在底的內表面辨認**trigone（膀胱三角）**（圖 5.19）。Trigone 的三個角是尿道內口與兩個輸尿管口。尿道內口位於膀胱的最下點。**Interureteric crest**（輸尿管間嵴）是橫跨兩側輸尿管口之間的脊。
 [G 225; L 267; N 350; R 338; C 354]
 
 **5.** 觀察 trigone 上的黏膜是光滑的。膀胱其他部分的黏膜在膀胱空虛時呈皺襞，但可隨充盈而伸展。
@@ -589,7 +589,7 @@ weight: 5
 
 **4.** 辨認髂內動靜脈前幹的分支（圖 5.23）：
 
-- **Umbilical artery（臍動靜脈）**——在內側臍皺襞中，找到**內側臍韌帶（medial umbilical ligament）**（臍動靜脈的殘餘），並用鈍性解剖向後追蹤至臍動靜脈。注意數條**膀胱上動靜脈（superior vesical arteries）**起源於臍動靜脈的下表面，下降至膀胱的上外側部。
+- **Umbilical artery（臍動靜脈）**——在內側臍皺襞中，找到**內側臍韌帶（medial umbilical ligament）**（臍動靜脈的殘餘），並用鈍性解剖向後追蹤至臍動靜脈。注意數條**膀胱上動靜脈**（superior vesical arteries）起源於臍動靜脈的下表面，下降至膀胱的上外側部。
 - **Obturator artery（閉孔動靜脈）**——進入閉孔管。在骨盆腔外側壁找到閉孔動靜脈進入閉孔管之處，向後追蹤至其起源。在約 20% 的案例中，**異常閉孔動靜脈**（來自髂外動靜脈）跨過骨盆緣，在股疝修補手術中有受傷的風險。
 - **Inferior vesical artery（膀胱下動靜脈）**——走向膀胱底供應膀胱、精囊與攝護腺。膀胱下動靜脈只在男性有命名分支；在女性，它是陰道動靜脈的無名分支。
 - **Middle rectal artery（直腸中動靜脈）**——向內側走向直腸。它常與膀胱下動靜脈共幹，使陽性辨認困難。將直腸中動靜脈追蹤至直腸來確認。像膀胱下動靜脈一樣，直腸中動靜脈也發分支至精囊與攝護腺。
@@ -610,19 +610,19 @@ weight: 5
 
 [G 211; L 275; N 390; R 471; C 362]
 
-骨盆腔的軀體叢是**骶叢（sacral plexus）**與**尾骨叢（coccygeal plexus）**。這些叢位於骨盆腔臟器與外側骨盆壁之間，位於 endopelvic fascia 內。這些軀體神經叢由 L4 至 S4 脊神經腹側根的纖維形成。
+骨盆腔的軀體叢是**骶叢**（sacral plexus）與**尾骨叢（coccygeal plexus）**。這些叢位於骨盆腔臟器與外側骨盆壁之間，位於 endopelvic fascia 內。這些軀體神經叢由 L4 至 S4 脊神經腹側根的纖維形成。
 
 骨盆腔主要的內臟神經叢是**下腹叢（inferior hypogastric plexus）**（亦稱骨盆腔叢）。它由**腹下神經（hypogastric nerves）**、**骶內臟神經（sacral splanchnic nerves）**（交感神經）與**骨盆內臟神經（pelvic splanchnic nerves）**（副交感神經）的纖維形成。
 
 **1.** 用手指將直腸從骶骨與尾骨前面遊離。
 
-**2.** 向內側拉開直腸，辨認骶神經叢。骶叢與**梨狀肌（piriformis muscle）**的前面密切相關。確認以下內容（圖 5.24）：
+**2.** 向內側拉開直腸，辨認骶神經叢。骶叢與**梨狀肌**（piriformis muscle）的前面密切相關。確認以下內容（圖 5.24）：
 - **腰骶幹（lumbosacral trunk）**（L4 與 L5 的腹側根）連接於骶叢。
 - S2 與 S3 的腹側根在梨狀肌近端附著處之間穿出。
-- **坐骨神經（sciatic nerve）**由 L4 至 S3 的腹側根形成。坐骨神經通常通過梨狀肌下方的坐骨大孔離開骨盆腔。
+- **坐骨神經**（sciatic nerve）由 L4 至 S3 的腹側根形成。坐骨神經通常通過梨狀肌下方的坐骨大孔離開骨盆腔。
 - 臀上動靜脈通常在腰骶幹與 S1 腹側根之間通過梨狀肌上方離開骨盆腔。
 - 臀下動靜脈通常在 S2 與 S3 腹側根之間通過梨狀肌下方離開骨盆腔，但也可在 S1 與 S2 之間通過。
-- **Pudendal nerve（陰部神經）**由 S2、S3 與 S4 的腹側根的纖維形成。陰部神經通過梨狀肌下方離開骨盆腔。
+- **Pudendal nerve**（陰部神經）由 S2、S3 與 S4 的腹側根的纖維形成。陰部神經通過梨狀肌下方離開骨盆腔。
 
 **3.** 辨認**骨盆內臟神經（pelvic splanchnic nerves）**（nervi erigentes）。骨盆內臟神經是 S2、S3 與 S4 腹側根的分支（圖 5.24）。骨盆內臟神經攜帶節前副交感神經軸突，支配骨盆腔臟器與遠端胃腸道（從左側結腸曲到肛管）。
 [G 211; L 276; N 390; R 349; C 362]
@@ -653,7 +653,7 @@ weight: 5
 
 ### 解剖概述
 
-骨盆膈是骨盆腔的肌肉底板。骨盆膈由**提肛肌（levator ani muscle）**與**尾骨肌（coccygeus muscle）**加上覆蓋其上、下表面的筋膜組成（圖 5.25A, B）。骨盆膈從恥骨聯合延伸到尾骨。外側，骨盆膈附著於覆蓋 obturator internus muscle 的筋膜。尿道與肛管通過骨盆膈中線上的開口，分別稱為**泌尿生殖裂孔（urogenital hiatus）**與**肛門裂孔（anal hiatus）**。
+骨盆膈是骨盆腔的肌肉底板。骨盆膈由**提肛肌**（levator ani muscle）與**尾骨肌**（coccygeus muscle）加上覆蓋其上、下表面的筋膜組成（圖 5.25A, B）。骨盆膈從恥骨聯合延伸到尾骨。外側，骨盆膈附著於覆蓋 obturator internus muscle 的筋膜。尿道與肛管通過骨盆膈中線上的開口，分別稱為**泌尿生殖裂孔**（urogenital hiatus）與**肛門裂孔（anal hiatus）**。
 
 ### 解剖操作
 
@@ -711,7 +711,7 @@ weight: 5
 **Labium majus** 的解剖與男性陰囊的解剖相對應。
 [G 114; L 221; R 220]
 
-**1.** 在淺腹股溝環處，用鈍性解剖證明**圓韌帶（round ligament of the uterus）**從淺腹股溝環穿出，散開進入形成大陰唇的脂肪組織中。圓韌帶是精細的結構，只能在淺腹股溝環遠端 1 到 2 cm 處顯示。
+**1.** 在淺腹股溝環處，用鈍性解剖證明**圓韌帶**（round ligament of the uterus）從淺腹股溝環穿出，散開進入形成大陰唇的脂肪組織中。圓韌帶是精細的結構，只能在淺腹股溝環遠端 1 到 2 cm 處顯示。
 [G 115; R 220]
 
 > **臨床重點**：**大陰唇的淋巴引流**
@@ -743,7 +743,7 @@ weight: 5
 
 **2.** 檢查**外陰（vulva）**（女性外生殖器）（圖 5.26）。辨認以下結構：
 
-- ** Mons pubis（恥骨丘）**
+- **Mons pubis（恥骨丘）**
 - **Anterior labial commissure（前陰唇連合）**
 - **Labium majus（大陰唇）**
 - **Clitoris（陰蒂）**——**Prepuce（包皮）**、**Glans（龜頭）**、**Frenulum of clitoris（陰蒂繫帶）**
@@ -853,7 +853,7 @@ weight: 5
 
 ### 解剖概述
 
-女性骨盆腔前方含有膀胱，中央含有女性內生殖器，後方含有直腸（圖 5.32）。**Adnexa（附件）**一詞是指卵巢、子宮輸卵管與卵巢的韌帶。切除卵巢（卵巢切除術）或不切除卵巢是常見的手術程序。
+女性骨盆腔前方含有膀胱，中央含有女性內生殖器，後方含有直腸（圖 5.32）。**Adnexa**（附件）一詞是指卵巢、子宮輸卵管與卵巢的韌帶。切除卵巢（卵巢切除術）或不切除卵巢是常見的手術程序。
 
 解剖順序如下：研究女性骨盆腔的腹膜。將骨盆正中切開，研究切面的表面。研究卵巢與陰道。將卵巢管從追蹤至卵巢。研究卵巢。
 
@@ -866,7 +866,7 @@ weight: 5
 **1.** 參考圖 5.32，檢查女性骨盆腔的腹膜。注意腹膜：
 1. 從前腹壁、恥骨上方通過（圖 5.32，標號 2）
 2. 覆蓋膀胱的上表面
-3. 從膀胱上表面到形成**膀胱陰道陷凹（vesicouterine pouch）**的卵巢
+3. 從膀胱上表面到形成**膀胱陰道陷凹**（vesicouterine pouch）的卵巢
 4. 覆蓋卵巢的底與體，並接觸陰道後壁的腹膜
 5. 在卵巢與直腸之間形成**直腸卵巢陷凹（rectouterine pouch）**
 6. 接觸直腸的前表面與兩側
@@ -896,7 +896,7 @@ weight: 5
 
 **8.** 辨認**卵巢懸韌帶（suspensory ligament of the ovary）**，這是覆蓋卵巢血管的腹膜皺襞。卵巢懸韌帶從卵巢的上面向大骨盆腔延伸。
 
-**9.** **Endopelvic fascia（腹膜外筋膜）**含有被動支持卵巢的結締組織增厚部。用圖示研究並注意：
+**9.** **Endopelvic fascia**（腹膜外筋膜）含有被動支持卵巢的結締組織增厚部。用圖示研究並注意：
 [G 255; L 270; N 345; C 355]
 
 - **Uterosacral（sacrogenital）ligament（宮骶韌帶）**——從宮頸延伸到骶骨。宮骶韌帶位於宮骶皺襞之下。
@@ -965,7 +965,7 @@ weight: 5
 
 **10.** 觀察**卵巢（ovary）**。卵巢是橢圓形的，有卵巢管（遠）極與卵巢（近）極。卵巢血管進入卵巢的卵巢管極，卵巢韌帶附著於卵巢極。
 
-**11.** 卵巢位於**卵巢窩（ovarian fossa）**中。卵巢窩是骨盆腔外側壁上的淺凹，其邊界為輸尿管、髂外靜脈與卵巢管。
+**11.** 卵巢位於**卵巢窩**（ovarian fossa）中。卵巢窩是骨盆腔外側壁上的淺凹，其邊界為輸尿管、髂外靜脈與卵巢管。
 
 **12.** 回顧卵巢血管的腹部起源與路徑。注意它們穿過卵巢懸韌帶（圖 5.35）。
 
