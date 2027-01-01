@@ -1792,7 +1792,7 @@ title: "Ch7 Head & Neck 第 2001-3000 行"
 
 **2.** 在左側頸椎椎體前面，研究**交感神經幹**。辨識**頸上、頸中、頸下交感神經節**。觀察連接交感神經節與頸神經前支的**灰交通支（gray rami communicantes）**。
 
-> **臨床重點**：頸交感神經節（ Cervical Sympathetic Ganglia）——頸下神經節常與第一胸交感神經節融合，形成**星狀神經節（stellate ganglion）**。星狀神經節阻滯常用於治療上肢交感神經相關疾病，如反射性交感神經萎縮症（CRPS）和雷諾現象。
+> **臨床重點**：頸交感神經節（Cervical Sympathetic Ganglia）——頸下神經節常與第一胸交感神經節融合，形成**星狀神經節（stellate ganglion）**。星狀神經節阻滯常用於治療上肢交感神經相關疾病，如反射性交感神經萎縮症（CRPS）和雷諾現象。
 
 **3.** 辨識**頭長肌（longus colli）**、**頭外側直肌**（longus capitis）和**前斜角肌（anterior scalene muscle）**（圖 7.61）。複習頸神經 C5 到 C8 前支對臂叢的組成。
 
