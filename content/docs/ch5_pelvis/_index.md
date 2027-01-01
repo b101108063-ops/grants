@@ -505,7 +505,7 @@ weight: 5
 **2.** 辨認膀胱的四個面（圖 5.21）：
 - **Superior（上表面）**——被腹膜覆蓋。
 - **Posterior（後面）**——上方被腹膜覆蓋，下方被直腸膀胱隔的 endopelvic fascia 覆蓋。
-- **Inferolateral（ pair）**——被 endopelvic fascia 覆蓋。
+- **Inferolateral（pair）**——被 endopelvic fascia 覆蓋。
 
 **3.** 檢查膀胱壁並注意其厚度。膀胱壁由稱為**逼尿肌**（detrusor muscle）的平滑肌束組成。
 
@@ -939,7 +939,7 @@ weight: 5
 
 **3.** 在切開的標本中觀察**陰道（vagina）**（圖 5.34）。觀察陰道前壁比後壁短。辨認陰道穹窿並探索其四個部分（圖 5.34 與 5.35）：
 - **Anterior part（前部）**
-- **Lateral part（ pair：right and left）（側部）**
+- **Lateral part（pair：right and left）（側部）**
 - **Posterior part（後部）**
 
 **4.** 觀察陰道後壁（在陰道穹窿後部附近）與直腸卵巢陷凹的腹膜相接觸。
